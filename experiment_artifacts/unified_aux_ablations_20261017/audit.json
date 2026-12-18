@@ -1,0 +1,19 @@
+{
+  "checked_structural_assets": 31,
+  "checked_logit_hashes": 435,
+  "infeasible": [
+    {
+      "task": "twitch/k32",
+      "error": "K=32 fails the predeclared occupancy gate: {'empty': 10, 'singleton': 0, 'singleton_fraction': 0.0, 'lt5': 10, 'lt5_fraction': 0.3125, 'min': 0, 'median': 91.0, 'max': 1862, 'cluster_sizes': [1215, 1862, 1047, 1644, 38, 924, 1757, 1755, 1776, 1308, 1140, 416, 688, 516, 105, 322, 102, 80, 19, 22, 40, 36, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}"
+    }
+  ],
+  "unresolved_asset_failures": [],
+  "api_caches_by_requested_model": {
+    "qwen3.7-plus-2026-05-26": 2899,
+    "qwen3.7-text-embedding": 149,
+    "qwen3.8-max-0902": 2773
+  },
+  "exact_chat_model_ids_verified": true,
+  "main_result_hashes_unchanged": true,
+  "k16_preparation_matches": true
+}

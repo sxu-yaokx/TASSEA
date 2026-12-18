@@ -1,0 +1,47 @@
+{
+  "job": {
+    "id": "job-0121",
+    "dataset": "cora",
+    "method": "AllSetformer",
+    "variant": "raw",
+    "family": "anchor",
+    "arm": "raw",
+    "seed": 401,
+    "alpha": 0.25,
+    "gamma": 1.0,
+    "dim": 512,
+    "control": "none",
+    "reuse": true
+  },
+  "source_logits": "experiment_artifacts\\unified_aux_all_backbones_20261016\\logits\\AllSetformer\\cora\\raw\\cora\\seed-401.pt",
+  "logits_sha256": "b9ceba9946dfd84d06e10f1b4c1baae0a337e017f9f25d6a1b65997e338edfa9",
+  "split_sha256": "8b4a5cc4440146251aa81936c6c7878b68d217d27d9bf78505b40c8add4d00a8",
+  "probability": {
+    "kind": "cached_llm",
+    "path": "experiment_artifacts\\cora_gain_search_20260813\\cached_label_features\\cora_cached_pseudo_labels_aligned.pt",
+    "sha256": "3e92a13c58a1bd81b28e123a8c2fbd164d2e59de53234259c7e3a37b005c2f71"
+  },
+  "beta": 0.05,
+  "metrics": {
+    "valid": {
+      "base": {
+        "acc": 74.44608567208272,
+        "macro_f1": 72.31112527626783
+      },
+      "plus_probability": {
+        "acc": 74.74150664697193,
+        "macro_f1": 72.64431086611506
+      }
+    },
+    "test": {
+      "base": {
+        "acc": 76.51403249630724,
+        "macro_f1": 73.693037295226
+      },
+      "plus_probability": {
+        "acc": 76.51403249630724,
+        "macro_f1": 73.693037295226
+      }
+    }
+  }
+}

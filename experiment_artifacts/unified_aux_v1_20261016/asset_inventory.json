@@ -1,0 +1,50 @@
+[
+  {
+    "dataset": "cora",
+    "status": "reusable",
+    "snapshot": "data/snapshots/cora-HGNN-control-seed0.pt",
+    "valid": [
+      {
+        "embedding": "data/external/legacy_prototypes/cora/prototype_llm_nodes.pt",
+        "manifest": "data/external/legacy_prototypes/cora/prototype_manifest.json"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "dataset": "coauthor_dblp",
+    "status": "reusable",
+    "snapshot": "data/snapshots/coauthor_dblp-HGNN-control-seed0.pt",
+    "valid": [
+      {
+        "embedding": "data/external/legacy_prototypes/coauthor_dblp/prototype_llm_nodes.pt",
+        "manifest": "data/external/legacy_prototypes/coauthor_dblp/prototype_manifest.json"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "dataset": "NTU2012",
+    "status": "reusable",
+    "snapshot": "data/snapshots/NTU2012-HGNN-control-seed0.pt",
+    "valid": [
+      {
+        "embedding": "data/external/legacy_prototypes/NTU2012/prototype_llm_nodes.pt",
+        "manifest": "data/external/legacy_prototypes/NTU2012/prototype_manifest.json"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "dataset": "twitch",
+    "status": "reusable",
+    "snapshot": "data/snapshots/twitch-HGNN-control-seed0.pt",
+    "valid": [
+      {
+        "embedding": "data/external/legacy_prototypes/twitch/prototype_llm_nodes.pt",
+        "manifest": "data/external/legacy_prototypes/twitch/prototype_manifest.json"
+      }
+    ],
+    "rejected": []
+  }
+]

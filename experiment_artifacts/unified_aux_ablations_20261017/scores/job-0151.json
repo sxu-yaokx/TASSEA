@@ -1,0 +1,47 @@
+{
+  "job": {
+    "id": "job-0151",
+    "dataset": "twitch",
+    "method": "AllSetformer",
+    "variant": "raw",
+    "family": "anchor",
+    "arm": "raw",
+    "seed": 401,
+    "alpha": 0.25,
+    "gamma": 1.0,
+    "dim": 512,
+    "control": "none",
+    "reuse": true
+  },
+  "source_logits": "experiment_artifacts\\unified_aux_all_backbones_20261016\\logits\\AllSetformer\\twitch\\raw\\twitch\\seed-401.pt",
+  "logits_sha256": "07978bf0434d1819598f03122105c1d70306904efd2407a3e576cf7554368b0f",
+  "split_sha256": "32e516a58d2927ffda374e4ab3ba450803dd8aefd94c04f1fa1b21985d1d8dfc",
+  "probability": {
+    "kind": "train_only_extratrees",
+    "path": "experiment_artifacts\\unified_aux_v1_alpha0p25_tree_llm_20261016\\probabilities\\tree\\twitch\\seed-401.pt",
+    "sha256": "5fdf9df89f4deadf10d3261b7b764f260a59a9a48ceb9cd3f0da4cc9ef34365f"
+  },
+  "beta": 1.0,
+  "metrics": {
+    "valid": {
+      "base": {
+        "acc": 52.22460147513681,
+        "macro_f1": 43.58232374172281
+      },
+      "plus_probability": {
+        "acc": 55.198667618367836,
+        "macro_f1": 55.188277205406024
+      }
+    },
+    "test": {
+      "base": {
+        "acc": 51.67737330478231,
+        "macro_f1": 44.362268197381766
+      },
+      "plus_probability": {
+        "acc": 55.05591244349274,
+        "macro_f1": 55.05591244349274
+      }
+    }
+  }
+}

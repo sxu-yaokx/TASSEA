@@ -1,0 +1,20 @@
+{
+  "qwen3.7-text-embedding": {
+    "successful_requests": 149,
+    "total_tokens": 545647,
+    "prompt_tokens": 545647,
+    "completion_tokens": 0
+  },
+  "qwen3.7-plus-2026-05-26": {
+    "successful_requests": 2899,
+    "total_tokens": 2208551,
+    "prompt_tokens": 2017497,
+    "completion_tokens": 191054
+  },
+  "qwen3.8-max-0902": {
+    "successful_requests": 2773,
+    "total_tokens": 2123416,
+    "prompt_tokens": 1970175,
+    "completion_tokens": 153241
+  }
+}

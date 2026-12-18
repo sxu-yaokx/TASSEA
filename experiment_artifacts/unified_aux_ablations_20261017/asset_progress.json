@@ -1,0 +1,44 @@
+{
+  "status": "complete_with_infeasible",
+  "complete": [
+    "cora/legacy/cloud",
+    "NTU2012/legacy/cloud",
+    "twitch/legacy/cloud",
+    "coauthor_dblp/legacy/cloud",
+    "cora/cloud_text",
+    "cora/qwen3.8-max-0902/structure",
+    "cora/qwen3.7-plus-2026-05-26/structure",
+    "NTU2012/qwen3.8-max-0902/structure",
+    "NTU2012/qwen3.7-plus-2026-05-26/structure",
+    "twitch/qwen3.8-max-0902/structure",
+    "twitch/qwen3.7-plus-2026-05-26/structure",
+    "coauthor_dblp/qwen3.8-max-0902/structure",
+    "coauthor_dblp/qwen3.7-plus-2026-05-26/structure",
+    "cora/k4",
+    "cora/k8",
+    "cora/k32",
+    "NTU2012/k4",
+    "NTU2012/k8",
+    "NTU2012/k32",
+    "twitch/k4",
+    "twitch/k8",
+    "coauthor_dblp/k4",
+    "coauthor_dblp/k8",
+    "coauthor_dblp/k32",
+    "cora/probabilities/qwen3.7-plus-2026-05-26",
+    "cora/probabilities/qwen3.8-max-0902"
+  ],
+  "failed": [],
+  "recovered": [
+    {
+      "task": "cora/probabilities/qwen3.8-max-0902",
+      "error": "Request timed out."
+    }
+  ],
+  "infeasible": [
+    {
+      "task": "twitch/k32",
+      "error": "K=32 fails the predeclared occupancy gate: {'empty': 10, 'singleton': 0, 'singleton_fraction': 0.0, 'lt5': 10, 'lt5_fraction': 0.3125, 'min': 0, 'median': 91.0, 'max': 1862, 'cluster_sizes': [1215, 1862, 1047, 1644, 38, 924, 1757, 1755, 1776, 1308, 1140, 416, 688, 516, 105, 322, 102, 80, 19, 22, 40, 36, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}"
+    }
+  ]
+}

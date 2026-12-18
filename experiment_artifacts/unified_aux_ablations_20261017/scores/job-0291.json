@@ -1,0 +1,53 @@
+{
+  "job": {
+    "id": "job-0291",
+    "dataset": "NTU2012",
+    "method": "HGNN",
+    "variant": "llm_qwen3.7-plus-2026-05-26_cloud",
+    "family": "llm_encoder",
+    "arm": "full",
+    "seed": 400,
+    "alpha": 0.25,
+    "gamma": 1.0,
+    "dim": 512,
+    "control": "none",
+    "struct_path": "experiment_artifacts\\unified_aux_ablations_20261017\\assets\\NTU2012\\qwen3.7-plus-2026-05-26__cloud\\prototype_llm_nodes.pt",
+    "asset_ready": "experiment_artifacts\\unified_aux_ablations_20261017\\assets\\NTU2012\\qwen3.7-plus-2026-05-26__cloud\\ready.json",
+    "llm": "qwen3.7-plus-2026-05-26",
+    "encoder": "cloud"
+  },
+  "source_logits": "experiment_artifacts\\unified_aux_ablations_20261017\\logits\\job-0291\\NTU2012\\seed-400.pt",
+  "logits_sha256": "bfa4c2e2828519f315a3a6354f9a40e2037165b8b3ead28cd814d2b66aa07b34",
+  "split_sha256": "b4f3e2971de1de9aeb9b7ae1159770c264b0b5a66f222983b9c102bb0854e085",
+  "probability": {
+    "kind": "train_only_extratrees",
+    "path": "experiment_artifacts\\unified_aux_v1_alpha0p25_tree_llm_20261016\\probabilities\\tree\\NTU2012\\seed-400.pt",
+    "sha256": "89800251ce50ad57bfc7a31d84a9b35b1806457212aec5eec30aa1b49f7e88b5"
+  },
+  "beta": 1.0,
+  "metrics": {
+    "valid": {
+      "base": {
+        "acc": 81.11332007952286,
+        "macro_f1": 72.27816818825323
+      },
+      "plus_probability": {
+        "acc": 84.89065606361828,
+        "macro_f1": 77.34767414993789
+      }
+    },
+    "test": {
+      "base": {
+        "acc": 81.70974155069582,
+        "macro_f1": 72.50993302578962
+      },
+      "plus_probability": {
+        "acc": 83.49900596421472,
+        "macro_f1": 74.46025513189106
+      }
+    }
+  },
+  "seconds": 11.312999999999874,
+  "device": "cuda:1",
+  "log": "experiment_artifacts\\unified_aux_ablations_20261017\\logs\\job-0291.log"
+}

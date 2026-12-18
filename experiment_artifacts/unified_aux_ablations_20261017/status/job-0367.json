@@ -1,0 +1,7 @@
+{
+  "job_id": "job-0367",
+  "status": "infeasible",
+  "reason": "K=32 fails the predeclared occupancy gate: {'empty': 10, 'singleton': 0, 'singleton_fraction': 0.0, 'lt5': 10, 'lt5_fraction': 0.3125, 'min': 0, 'median': 91.0, 'max': 1862, 'cluster_sizes': [1215, 1862, 1047, 1644, 38, 924, 1757, 1755, 1776, 1308, 1140, 416, 688, 516, 105, 322, 102, 80, 19, 22, 40, 36, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}",
+  "failure_type": "label_free_occupancy_gate",
+  "not_oom": true
+}

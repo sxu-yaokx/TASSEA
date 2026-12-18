@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "datasets": [
+    {
+      "dataset": "cora",
+      "source_file": "cora-HGNN-control-seed0.pt",
+      "release_path": "data/snapshots/cora-HGNN-control-seed0.pt",
+      "bytes": 15665732,
+      "sha256": "d2de5346d7edaf42e188ccd6b9337049f9132155681bd02e1d66bbcd25a1f0cc",
+      "included_in_repository": false
+    },
+    {
+      "dataset": "NTU2012",
+      "source_file": "NTU2012-HGNN-control-seed0.pt",
+      "release_path": "data/snapshots/NTU2012-HGNN-control-seed0.pt",
+      "bytes": 1016025,
+      "sha256": "440b4b4b89fde25e41a942efdb70ad931141e1f52efb4b9c2e7ba572a08d0e3a",
+      "included_in_repository": false
+    },
+    {
+      "dataset": "twitch",
+      "source_file": "twitch-HGNN-control-seed0.pt",
+      "release_path": "data/snapshots/twitch-HGNN-control-seed0.pt",
+      "bytes": 1137874,
+      "sha256": "66054d84fab9d6a0fd20575db161dd3b51e69fa706e4800db9c45b5a734e3122",
+      "included_in_repository": false
+    },
+    {
+      "dataset": "coauthor_dblp",
+      "source_file": "coauthor_dblp-HGNN-control-seed0.pt",
+      "release_path": "data/snapshots/coauthor_dblp-HGNN-control-seed0.pt",
+      "bytes": 238007683,
+      "sha256": "6ad50fe4346050c12cad0e07e4c8431ed2c34a3ea1a190d93347c8f22ebf06ef",
+      "included_in_repository": false
+    }
+  ],
+  "external_inputs": [
+    {
+      "kind": "legacy structural prototype source",
+      "required_for": "assets.py",
+      "relative_path": "data/external/legacy_prototypes/<dataset>/",
+      "included": false
+    },
+    {
+      "kind": "new structural/text/probability assets",
+      "required_for": "campaign.py and analysis.py",
+      "relative_path": "experiment_artifacts/unified_aux_ablations_20261017/assets|probabilities/",
+      "included": false
+    },
+    {
+      "kind": "original raw/full seed logits for 72 reused anchor tasks",
+      "required_for": "campaign.py and offline_scores.py",
+      "relative_path": "experiment_artifacts/unified_aux_all_backbones_20261016/logits/",
+      "included": false
+    },
+    {
+      "kind": "frozen source training split comparison",
+      "required_for": "score_all_backbones.py",
+      "relative_path": "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/training_comparison.json",
+      "included": false
+    },
+    {
+      "kind": "class probability artifacts",
+      "required_for": "offline_scores.py",
+      "relative_path": "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/ and experiment_artifacts/unified_aux_v1_20261016/ probability caches",
+      "included": false
+    },
+    {
+      "kind": "Cora original title/abstract and prompt inputs",
+      "required_for": "assets.py",
+      "relative_path": "llmHG/data/response/text_rich/cora/question.csv and source text data",
+      "included": false
+    },
+    {
+      "kind": "local Qwen3 embedding model",
+      "required_for": "assets.py local embedding route",
+      "model": "Qwen/Qwen3-Embedding-0.6B",
+      "included": false
+    }
+  ]
+}

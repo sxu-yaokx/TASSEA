@@ -1,0 +1,34 @@
+[
+  {
+    "dataset": "cora",
+    "assignment_equal": true,
+    "prompts_equal": true,
+    "prototype_method": "kmeans",
+    "local_encoder_max_absolute_difference": 5.746260285377502e-07,
+    "local_encoder_mean_cosine": 1.0
+  },
+  {
+    "dataset": "NTU2012",
+    "assignment_equal": true,
+    "prompts_equal": true,
+    "prototype_method": "balanced_rank",
+    "local_encoder_max_absolute_difference": 5.587935447692871e-07,
+    "local_encoder_mean_cosine": 1.0
+  },
+  {
+    "dataset": "twitch",
+    "assignment_equal": true,
+    "prompts_equal": true,
+    "prototype_method": "kmeans",
+    "local_encoder_max_absolute_difference": 5.140900611877441e-07,
+    "local_encoder_mean_cosine": 1.0
+  },
+  {
+    "dataset": "coauthor_dblp",
+    "assignment_equal": true,
+    "prompts_equal": true,
+    "prototype_method": "kmeans",
+    "local_encoder_max_absolute_difference": 5.513429641723633e-07,
+    "local_encoder_mean_cosine": 1.0
+  }
+]

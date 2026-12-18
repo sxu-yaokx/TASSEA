@@ -1,0 +1,49 @@
+{
+  "job": {
+    "id": "job-0073",
+    "dataset": "cora",
+    "method": "UniGCNII",
+    "variant": "align",
+    "family": "modules",
+    "arm": "align",
+    "seed": 401,
+    "alpha": 0.25,
+    "gamma": 1.0,
+    "dim": 512,
+    "control": "none"
+  },
+  "source_logits": "experiment_artifacts\\unified_aux_ablations_20261017\\logits\\job-0073\\cora\\seed-401.pt",
+  "logits_sha256": "f2317703792f5bb6ebceea7d3c62acd17fb9ff770b3f4b226f85a49e42e2d892",
+  "split_sha256": "8b4a5cc4440146251aa81936c6c7878b68d217d27d9bf78505b40c8add4d00a8",
+  "probability": {
+    "kind": "cached_llm",
+    "path": "experiment_artifacts\\cora_gain_search_20260813\\cached_label_features\\cora_cached_pseudo_labels_aligned.pt",
+    "sha256": "3e92a13c58a1bd81b28e123a8c2fbd164d2e59de53234259c7e3a37b005c2f71"
+  },
+  "beta": 0.05,
+  "metrics": {
+    "valid": {
+      "base": {
+        "acc": 84.3426883308715,
+        "macro_f1": 82.39774884584426
+      },
+      "plus_probability": {
+        "acc": 84.19497784342688,
+        "macro_f1": 82.10123036744197
+      }
+    },
+    "test": {
+      "base": {
+        "acc": 85.96750369276218,
+        "macro_f1": 83.34697257221987
+      },
+      "plus_probability": {
+        "acc": 86.70605612998523,
+        "macro_f1": 84.2205107186393
+      }
+    }
+  },
+  "seconds": 10.969000000000051,
+  "device": "cuda:1",
+  "log": "experiment_artifacts\\unified_aux_ablations_20261017\\logs\\job-0073.log"
+}

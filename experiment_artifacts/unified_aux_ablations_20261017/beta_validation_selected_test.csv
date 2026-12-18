@@ -1,0 +1,13 @@
+﻿method,dataset,seed,beta,selection,acc,macro_f1
+HGNN,cora,400,0.2,mean_validation_accuracy_then_smaller_beta,85.96750369276218,83.97640010222298
+HGNN,cora,401,0.2,mean_validation_accuracy_then_smaller_beta,85.67208271787297,83.86638217489961
+HGNN,cora,402,0.2,mean_validation_accuracy_then_smaller_beta,83.89955686853766,82.17840477385661
+HGNN,NTU2012,400,2.0,mean_validation_accuracy_then_smaller_beta,84.49304174950298,75.3366095102299
+HGNN,NTU2012,401,2.0,mean_validation_accuracy_then_smaller_beta,87.8727634194831,80.7682960430552
+HGNN,NTU2012,402,2.0,mean_validation_accuracy_then_smaller_beta,86.67992047713717,76.74136756035492
+HGNN,twitch,400,2.0,mean_validation_accuracy_then_smaller_beta,54.81798715203426,54.80938146609259
+HGNN,twitch,401,2.0,mean_validation_accuracy_then_smaller_beta,55.10349750178444,55.09811899875068
+HGNN,twitch,402,2.0,mean_validation_accuracy_then_smaller_beta,54.41351415655484,54.36782052095705
+HGNN,coauthor_dblp,400,1.0,mean_validation_accuracy_then_smaller_beta,91.41003292659306,91.20153809953487
+HGNN,coauthor_dblp,401,1.0,mean_validation_accuracy_then_smaller_beta,91.42940151074956,90.87893790973996
+HGNN,coauthor_dblp,402,1.0,mean_validation_accuracy_then_smaller_beta,91.43908580282782,91.12030306698652

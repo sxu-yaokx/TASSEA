@@ -1,0 +1,17 @@
+﻿dataset,parameter,value,variant,selected_by,method,prediction,n,acc_mean,acc_sd,macro_f1_mean,macro_f1_sd
+cora,alpha,0.0,alpha_0.0,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,84.78581979320532,0.7816104316291234,82.58721701503457,0.5213595301884021
+cora,gamma,2.0,gamma_2.0,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,85.37666174298376,0.39080521581456573,83.10186564156459,0.2737814458431083
+cora,dimension,512,full,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,84.3919251600197,0.37172990818664076,82.16182431862403,0.16341105936480155
+cora,K,32,k_32,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,84.49039881831611,0.7385524372230421,82.20295592841585,0.5679786313754269
+NTU2012,alpha,0.0625,alpha_0.0625,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,84.82438701126574,1.5945936932426752,75.63440923049507,3.0451540182717545
+NTU2012,gamma,2.0,gamma_2.0,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,87.6076872100729,1.0201990933293985,80.39380737013276,0.6493903905237569
+NTU2012,dimension,512,full,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,84.95692511597085,1.3237232839919233,76.1774575114302,2.161100916022356
+NTU2012,K,4,k_4,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,84.95692511597085,1.4921577533727912,75.99570757746987,2.7291071484708675
+twitch,alpha,0.125,alpha_0.125,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,54.87350305337458,0.15110285417763739,54.84291414049908,0.15321143679446128
+twitch,gamma,1,full,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,54.79419462288841,0.15601804721156332,54.76572357409791,0.1285872989792872
+twitch,dimension,128,dim_128,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,54.7862637798398,0.22613335600576298,54.75078038209111,0.21664470377990774
+twitch,K,4,k_4,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,54.77833293679118,0.3657658040320502,54.73620776051197,0.40165225476537525
+coauthor_dblp,alpha,.25,full,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,91.42617341339015,0.014793000500216839,91.06692635875379,0.16779310280893664
+coauthor_dblp,gamma,0.5,gamma_0.5,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,91.4939634579379,0.07827720093603108,91.11536343425966,0.19711441938498378
+coauthor_dblp,dimension,256,dim_256,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,91.56175350248564,0.08236394100441367,91.18091095238292,0.2445949818569696
+coauthor_dblp,K,4,k_4,mean_validation_accuracy_then_smaller_value,HGNN,plus_probability,3,91.4358577054684,0.02958600100042903,91.08339507931991,0.1829477217546033

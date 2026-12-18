@@ -1,0 +1,3 @@
+# Minimal dependencies for regenerating figures from the packaged CSVs.
+numpy==1.24.3
+matplotlib==3.10.8

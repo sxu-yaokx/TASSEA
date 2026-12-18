@@ -1,0 +1,47 @@
+{
+  "job": {
+    "id": "job-0170",
+    "dataset": "coauthor_dblp",
+    "method": "AllSetformer",
+    "variant": "full",
+    "family": "modules",
+    "arm": "full",
+    "seed": 402,
+    "alpha": 0.25,
+    "gamma": 1.0,
+    "dim": 512,
+    "control": "none",
+    "reuse": true
+  },
+  "source_logits": "experiment_artifacts\\unified_aux_all_backbones_20261016\\logits\\AllSetformer\\coauthor_dblp\\full\\coauthor_dblp\\seed-402.pt",
+  "logits_sha256": "3884da8ac9ebe3802e8ae14e23c971020c31aaf6f251ea1241485fbf4798ab79",
+  "split_sha256": "85e0a990cdc104dab78943592b2ff29c6c52b3ed977168faf20b853aff367e92",
+  "probability": {
+    "kind": "train_only_extratrees",
+    "path": "experiment_artifacts\\unified_aux_v1_alpha0p25_tree_llm_20261016\\probabilities\\tree\\coauthor_dblp\\seed-402.pt",
+    "sha256": "750a43640b8fd23062f04d80a0df9d4466fb99ec08c41c4b76d032de80c01dfb"
+  },
+  "beta": 1.0,
+  "metrics": {
+    "valid": {
+      "base": {
+        "acc": 89.93704600484261,
+        "macro_f1": 89.45975278011778
+      },
+      "plus_probability": {
+        "acc": 90.02421307506053,
+        "macro_f1": 89.5520757582048
+      }
+    },
+    "test": {
+      "base": {
+        "acc": 90.12202208018594,
+        "macro_f1": 89.63925960335244
+      },
+      "plus_probability": {
+        "acc": 90.19949641681193,
+        "macro_f1": 89.74524477812666
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "device": "cuda:1",
+  "seconds": 10.968000000000075,
+  "job_id": "job-0100"
+}

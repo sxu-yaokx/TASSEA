@@ -1,0 +1,2872 @@
+{
+  "description": "Exact source files used for this completed run; archive outside GitHub and restore to these project-relative paths before exact rerun.",
+  "legacy_prototype_inputs": [
+    {
+      "dataset": "cora",
+      "files": {
+        "embedding": {
+          "project_path": "data/external/legacy_prototypes/cora/prototype_llm_nodes.pt",
+          "bytes": 5547224,
+          "sha256": "9718abf9d8a468d35ae5e85c3f3948a1d376c56e802145808253324f3d7d6f42"
+        },
+        "manifest": {
+          "project_path": "data/external/legacy_prototypes/cora/prototype_manifest.json",
+          "bytes": 3560,
+          "sha256": "16fa937be15f8a9dbe041706b4dc4e654da06046afb23b271aba6854b1bf4720"
+        }
+      },
+      "included_in_repository": false
+    },
+    {
+      "dataset": "coauthor_dblp",
+      "files": {
+        "embedding": {
+          "project_path": "data/external/legacy_prototypes/coauthor_dblp/prototype_llm_nodes.pt",
+          "bytes": 84587736,
+          "sha256": "e1e5601449806236f14faed8aadc75e7abc13317b0e91b1a0b408602af9fdb68"
+        },
+        "manifest": {
+          "project_path": "data/external/legacy_prototypes/coauthor_dblp/prototype_manifest.json",
+          "bytes": 3554,
+          "sha256": "6d850d3e532bc46114c963b3f4d2edcf3504d1d47d1514b994a1fa670588ea54"
+        }
+      },
+      "included_in_repository": false
+    },
+    {
+      "dataset": "NTU2012",
+      "files": {
+        "embedding": {
+          "project_path": "data/external/legacy_prototypes/NTU2012/prototype_llm_nodes.pt",
+          "bytes": 4121816,
+          "sha256": "3a3ee0ee5547f6991bdfb7b0239c442b65c3253c34d25a688eaefb6faf50a75d"
+        },
+        "manifest": {
+          "project_path": "data/external/legacy_prototypes/NTU2012/prototype_manifest.json",
+          "bytes": 3585,
+          "sha256": "f3ef48aa5f53023c668b169e02a36e68031df1390e614757b595fefb52b8dbc8"
+        }
+      },
+      "included_in_repository": false
+    },
+    {
+      "dataset": "NTU2012",
+      "files": {
+        "embedding": {
+          "project_path": "data/external/legacy_prototypes/NTU2012/prototype_llm_nodes.pt",
+          "bytes": 4121816,
+          "sha256": "ec939324e5b941b7f7e944c4feacddf75d5008f0a94922dd28214bfcb96eabf0"
+        },
+        "manifest": {
+          "project_path": "data/external/legacy_prototypes/NTU2012/prototype_manifest.json",
+          "bytes": 3633,
+          "sha256": "140418d56fa5abd7403ff0863658850a75459437b87418e770d1baa13389543c"
+        }
+      },
+      "included_in_repository": false
+    },
+    {
+      "dataset": "twitch",
+      "files": {
+        "embedding": {
+          "project_path": "data/external/legacy_prototypes/twitch/prototype_llm_nodes.pt",
+          "bytes": 34432216,
+          "sha256": "d4d15886d5229a3a2be2605e8b691733d1106cc4a10960244b350e85c36a524b"
+        },
+        "manifest": {
+          "project_path": "data/external/legacy_prototypes/twitch/prototype_manifest.json",
+          "bytes": 3513,
+          "sha256": "04c17beb9734fcf5c34affef13cdf544de5f9ac975637a89e7b1fe7dcf68df41"
+        }
+      },
+      "included_in_repository": false
+    }
+  ],
+  "files": {
+    "experiment_artifacts/unified_aux_v1_20261016/snapshots/cora-HGNN-control-seed0.pt": {
+      "bytes": 15665732,
+      "sha256": "d2de5346d7edaf42e188ccd6b9337049f9132155681bd02e1d66bbcd25a1f0cc",
+      "role": "frozen_dataset_snapshot"
+    },
+    "experiment_artifacts/unified_aux_v1_20261016/snapshots/twitch-HGNN-control-seed0.pt": {
+      "bytes": 1137874,
+      "sha256": "66054d84fab9d6a0fd20575db161dd3b51e69fa706e4800db9c45b5a734e3122",
+      "role": "frozen_dataset_snapshot"
+    },
+    "experiment_artifacts/unified_aux_v1_20261016/snapshots/coauthor_dblp-HGNN-control-seed0.pt": {
+      "bytes": 238007683,
+      "sha256": "6ad50fe4346050c12cad0e07e4c8431ed2c34a3ea1a190d93347c8f22ebf06ef",
+      "role": "frozen_dataset_snapshot"
+    },
+    "external_inputs/4066fe8b7671/prototype_llm_nodes.pt": {
+      "bytes": 5547224,
+      "sha256": "9718abf9d8a468d35ae5e85c3f3948a1d376c56e802145808253324f3d7d6f42",
+      "role": "legacy_prototype_input"
+    },
+    "external_inputs/b5b101296732/prototype_manifest.json": {
+      "bytes": 3560,
+      "sha256": "16fa937be15f8a9dbe041706b4dc4e654da06046afb23b271aba6854b1bf4720",
+      "role": "legacy_prototype_input"
+    },
+    "experiment_artifacts/unified_aux_v1_20261016/assets/coauthor_dblp/prototype_llm_nodes.pt": {
+      "bytes": 84587736,
+      "sha256": "e1e5601449806236f14faed8aadc75e7abc13317b0e91b1a0b408602af9fdb68",
+      "role": "legacy_prototype_input"
+    },
+    "experiment_artifacts/unified_aux_v1_20261016/assets/coauthor_dblp/prototype_manifest.json": {
+      "bytes": 3554,
+      "sha256": "6d850d3e532bc46114c963b3f4d2edcf3504d1d47d1514b994a1fa670588ea54",
+      "role": "legacy_prototype_input"
+    },
+    "external_inputs/b161a53bc347/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "3a3ee0ee5547f6991bdfb7b0239c442b65c3253c34d25a688eaefb6faf50a75d",
+      "role": "legacy_prototype_input"
+    },
+    "external_inputs/8b869570b339/prototype_manifest.json": {
+      "bytes": 3585,
+      "sha256": "f3ef48aa5f53023c668b169e02a36e68031df1390e614757b595fefb52b8dbc8",
+      "role": "legacy_prototype_input"
+    },
+    "external_inputs/0608c15a7eb5/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "ec939324e5b941b7f7e944c4feacddf75d5008f0a94922dd28214bfcb96eabf0",
+      "role": "legacy_prototype_input"
+    },
+    "external_inputs/0546294ef529/prototype_manifest.json": {
+      "bytes": 3633,
+      "sha256": "140418d56fa5abd7403ff0863658850a75459437b87418e770d1baa13389543c",
+      "role": "legacy_prototype_input"
+    },
+    "experiment_artifacts/unified_aux_v1_20261016/assets/twitch/prototype_llm_nodes.pt": {
+      "bytes": 34432216,
+      "sha256": "d4d15886d5229a3a2be2605e8b691733d1106cc4a10960244b350e85c36a524b",
+      "role": "legacy_prototype_input"
+    },
+    "experiment_artifacts/unified_aux_v1_20261016/assets/twitch/prototype_manifest.json": {
+      "bytes": 3513,
+      "sha256": "04c17beb9734fcf5c34affef13cdf544de5f9ac975637a89e7b1fe7dcf68df41",
+      "role": "legacy_prototype_input"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/legacy__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "b5d4a6c26b10ead3a2bdc2cd22f01190aac710a920b8ea2a7324102a23dd3866",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/legacy__cloud/prototype_llm_nodes.pt": {
+      "bytes": 84587736,
+      "sha256": "742923372997ba93131b76dfbabe5a0248b3de457a237c4f8dd9e5d007c8c14e",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/legacy__cloud/prototype_manifest.json": {
+      "bytes": 4299,
+      "sha256": "4372e0701812999588dcd62c4f2f5e81b8b31d7f857a932d8d9be48dd626f34c",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "f8d6e90bbfcb93e1eea893bb2c7af22618a302b4fc9424e59de5f145ab66333f",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__cloud/prototype_llm_nodes.pt": {
+      "bytes": 84587736,
+      "sha256": "92e057ea903179af01a2f991814b9c400ffee4808b91bdc52f63c2e6618f19cb",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__cloud/prototype_manifest.json": {
+      "bytes": 4415,
+      "sha256": "838dfbc102abd07c01245092a89db1217b81dd0b8458f162c2994e35f80992dc",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__k32__local/llm_prototypes.pt": {
+      "bytes": 66751,
+      "sha256": "4be670f3e02b4acebf0ee7fe22126b2c736b254f4548aa02ab94abf270c920d2",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__k32__local/prototype_llm_nodes.pt": {
+      "bytes": 84587736,
+      "sha256": "f9d13c7bbda27861c9a0bbef46da7713d002dfe3175c3dd6c8f14e8e19d49278",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__k32__local/prototype_manifest.json": {
+      "bytes": 4530,
+      "sha256": "a4f27697c406f6de09c678802811432e047627b010674e41be954d2b3dd3f531",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__k4__local/llm_prototypes.pt": {
+      "bytes": 9407,
+      "sha256": "50dcbfb943662eab87df9ffddbba5f016478fa520d093006b0e87b2dadc2c81c",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__k4__local/prototype_llm_nodes.pt": {
+      "bytes": 84587736,
+      "sha256": "fcd5b119cb63e2e718517b15ea21370ef7b2fe43a91485e4ab4e07951f6b2d02",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__k4__local/prototype_manifest.json": {
+      "bytes": 4182,
+      "sha256": "6f017e613e0f41326c1f0b5d3f05eef3838c687233a8128f91d321c46d8575a0",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__k8__local/llm_prototypes.pt": {
+      "bytes": 17599,
+      "sha256": "650688cfda050d02c3307a4b84d659da0a3d46420e81a1b05edbd8eef6a2789b",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__k8__local/prototype_llm_nodes.pt": {
+      "bytes": 84587736,
+      "sha256": "42fed5f24c7c31a9646f77320231b45e5deeea2e6f29f3fbbf9571f179c7a99d",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__k8__local/prototype_manifest.json": {
+      "bytes": 4230,
+      "sha256": "960eccb3585bd0d17d94351502e1e5f758307ae45692a3f3a825e06c3eaf7476",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__local/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "8eebc533b00ef4c4c7e24d89c44dd09fde52f69352d6498a1f7be046a63e168d",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__local/prototype_llm_nodes.pt": {
+      "bytes": 84587736,
+      "sha256": "ae66dee88a32c23584b943de82f28a7153e98c599a768a7bcab90cda7e2f233c",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.7-plus-2026-05-26__local/prototype_manifest.json": {
+      "bytes": 4398,
+      "sha256": "636362e5929f4ee308be146e2d6bb8edc068d62f052b7626bb6ddd583aab6ad1",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.8-max-0902__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "fa404282e501aec64ddb6431159dd82c915501b9e444c38fd60cea89e117829b",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.8-max-0902__cloud/prototype_llm_nodes.pt": {
+      "bytes": 84587736,
+      "sha256": "6ea9269371e16776b0dac5186661e32e25266146a6e1cec4f9c7503922064680",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.8-max-0902__cloud/prototype_manifest.json": {
+      "bytes": 4387,
+      "sha256": "981f2b319d0c55ce230b81e52c6e7f74ff29521bf08b2b4526ea946efdb364b5",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.8-max-0902__local/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "b356a5aa3cde240fe890b8aa202bf549660fb89f339feba01c69bb8215059f5b",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.8-max-0902__local/prototype_llm_nodes.pt": {
+      "bytes": 84587736,
+      "sha256": "377900243ba80d6af521f88814794a38343467d34f7713396f01bba647c93a72",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/coauthor_dblp/qwen3.8-max-0902__local/prototype_manifest.json": {
+      "bytes": 4370,
+      "sha256": "4d005da569f957c388ff829d572fd0c91b30188e127a0c9e2086475191b92d70",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/legacy__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "76a4d7732bc4da7191dbe8a57068a2e03c651ef5b39c9edd7f3f7f3c3cba0376",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/legacy__cloud/prototype_llm_nodes.pt": {
+      "bytes": 5547224,
+      "sha256": "82658eb68ae3e2edec907896c1d2258a0c3e3eefe8294cb5a30b2eea1fc105a3",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/legacy__cloud/prototype_manifest.json": {
+      "bytes": 4466,
+      "sha256": "1ab7c6638fd53ed0b547e4a32ce63ae4ab30af76e21dfc0e16103c9512fc27c6",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "210a5608a8294dcaac6d2ca956979b2dae86bc7c7c8c2d48d09e79ef8e57625d",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__cloud/prototype_llm_nodes.pt": {
+      "bytes": 5547224,
+      "sha256": "11e67565c4f2029a4adedfca97159bf278489dfdad4de11e9eb977e7c83677f2",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__cloud/prototype_manifest.json": {
+      "bytes": 4594,
+      "sha256": "a0ddff02350dac328d6715ca6d4d752a017062e84f1ce79d761000d6596420fb",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__k32__local/llm_prototypes.pt": {
+      "bytes": 66751,
+      "sha256": "59b085bf0f3da961b5663976191c6fa8d680b53bfe899e92b9b2b5ac7a5f56aa",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__k32__local/prototype_llm_nodes.pt": {
+      "bytes": 5547224,
+      "sha256": "08cb64086eb6c17279d557bf320385f9724478e59105668e6c8a2dc8a4401647",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__k32__local/prototype_manifest.json": {
+      "bytes": 4607,
+      "sha256": "991099dff5d2d6b4d3ec20c0de1a1d89bf87cfc63b86f31ccabcdd26875fd828",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__k4__local/llm_prototypes.pt": {
+      "bytes": 9407,
+      "sha256": "15d9d53175090734102c1be858f168c75692252e5a13e465b98716762894fd61",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__k4__local/prototype_llm_nodes.pt": {
+      "bytes": 5547224,
+      "sha256": "6f3b08dc5c341e0a10db4852e54fda3d9542a5ac8984f838bb0368ce64d5179a",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__k4__local/prototype_manifest.json": {
+      "bytes": 4294,
+      "sha256": "921c09f0d5ece1ac6a7f6ad8ec0f3338f53794cd684e25a69ded1165d04eb932",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__k8__local/llm_prototypes.pt": {
+      "bytes": 17599,
+      "sha256": "0c50dbc8070bcd2bb9bb51892a538d905654ce4b6e333f1032f48833b27b8804",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__k8__local/prototype_llm_nodes.pt": {
+      "bytes": 5547224,
+      "sha256": "ecf5ce83e52601adda7eedcd8a747ebd42fdb9bc078cff697fabe76b4b0045ab",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__k8__local/prototype_manifest.json": {
+      "bytes": 4339,
+      "sha256": "85f95856c9b1cd26112f50c95775dfa24e08cf951f18d598b6bfc20147b83fde",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__local/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "fd8dd67c61ae3abdad81b53a64bb2d39969dbc918774b5e35dd0f912b053cf99",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__local/prototype_llm_nodes.pt": {
+      "bytes": 5547224,
+      "sha256": "e67ea5c5261be022094725539c757b44099c7c8e8c480f47e3acc33cec9ea41a",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.7-plus-2026-05-26__local/prototype_manifest.json": {
+      "bytes": 4577,
+      "sha256": "d5fd66329f2e703f6e548802291a7cb764c854cf745ee70a52b4653b9fc046ee",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.8-max-0902__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "0caf74a07e122d274fd92c51808cbd10275aa0b0f3df2337a14bd837d19d1d66",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.8-max-0902__cloud/prototype_llm_nodes.pt": {
+      "bytes": 5547224,
+      "sha256": "e389bce22dd06a2d7b031b22fbd3315a9055c03a9168503aed33aca35df7de4f",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.8-max-0902__cloud/prototype_manifest.json": {
+      "bytes": 4566,
+      "sha256": "4b581e0bd3ee1f9f525f810424e07c997b6a418896579a72efd3862b139ec140",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.8-max-0902__local/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "eb36dd90e5edb4073082c7810a987c79547c7e04d3e1ddcf98d7cd227af8260e",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.8-max-0902__local/prototype_llm_nodes.pt": {
+      "bytes": 5547224,
+      "sha256": "329abb8c8838c7488a73012198f0a849b71d0cf570027df91c2255e99ddb34ba",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/qwen3.8-max-0902__local/prototype_manifest.json": {
+      "bytes": 4549,
+      "sha256": "2c026aea8f307699d4bda5af87961a506f264d4d0d3d2e063494d261270bad7e",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/legacy__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "ab05a240dcdb4a82113c0d35cbac76f3ae3d251d60d066c6cfe6240489b4fe06",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/legacy__cloud/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "25e168f9e37130594f57ca4a86f5ea592316288b520a69bc4fadadc3dfe0bdbc",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/legacy__cloud/prototype_manifest.json": {
+      "bytes": 4340,
+      "sha256": "ae2f1f07e8e0898f1176ae3c36c377fffd906e8304fd606cb99a0eebf1cbf2e8",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "84c59c30e3f76bdc28030814b2ef50055c24daf330f93a633aa05ae83caef5c6",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__cloud/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "4fe835b606073a88e18f21bfa6c34d0349d5e555ecb51bc59d530a9e9eb2cdb2",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__cloud/prototype_manifest.json": {
+      "bytes": 4423,
+      "sha256": "1c25c56434de5237d237360dff67eed594f528bce5bb1708daedd01c7e8dac11",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__k32__local/llm_prototypes.pt": {
+      "bytes": 66751,
+      "sha256": "db56985ddb4121bd6efc189e92a7e63cc8adc76f4884950e5253f1e8b9f0ae38",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__k32__local/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "125e90b56cacd447539cee5c796711ec4a67212cdd00137b5d0f0bf49ebf26f3",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__k32__local/prototype_manifest.json": {
+      "bytes": 4487,
+      "sha256": "c2c4604656f97b73d8f03109a45e0792d3d4e000583cd663fd35c9f728bcce07",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__k4__local/llm_prototypes.pt": {
+      "bytes": 9407,
+      "sha256": "4945d27b089968e94bc39d7470bb040c6e0559fc508209bb1c2d0c2c41a5fe2f",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__k4__local/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "dd5713b62af0fe11faa8ab29d74ea211ccdf568555e5d64d7d4ea1eeeaa4777f",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__k4__local/prototype_manifest.json": {
+      "bytes": 4178,
+      "sha256": "6f5d8d858d0962b607d04c1ba160e1d26523c90eb1a6f1d5cb05ebb7e417f7ba",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__k8__local/llm_prototypes.pt": {
+      "bytes": 17599,
+      "sha256": "eea3e1d31acfdbe9b1c81ff2925e81d6b5a7c06a5c5e92e85c2b9d22dd525e13",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__k8__local/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "70d96618b04bd7a3d6bf87a3c67df731f0e4846d4b2608df8ce33762b946e5a1",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__k8__local/prototype_manifest.json": {
+      "bytes": 4226,
+      "sha256": "b72c2a56245fe05df966aca4a6a266998bdd56beedb354d23fbd2018a951304c",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__local/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "84f1dafc9a06fb8f7fdf29499336c607f4ace564411a5443d831cfa9d4b0c439",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__local/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "3b81539b49f856c2023268f46b3974d68d9d78b2c15f2109be8414b45ae1e801",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.7-plus-2026-05-26__local/prototype_manifest.json": {
+      "bytes": 4406,
+      "sha256": "aa2be4199414b52b94bd160cf1305ed0daa0ef24324fc2b019829005336aa93e",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.8-max-0902__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "fdc8cfda9122cf77536327db8b785f8bfbe04ffec9740d77a7d02d44b25ae0e1",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.8-max-0902__cloud/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "a3e8c40e893b494741288742ca6025766340c00bbcecc6d9956679927fab86bf",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.8-max-0902__cloud/prototype_manifest.json": {
+      "bytes": 4395,
+      "sha256": "ada3f131a49ce5676ffbc783bc6c4d685a2c42f7ceec2e56577fabfc081803b6",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.8-max-0902__local/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "54a1c13a3ebadcab08f6fabb39ed5b39346457e489315b550e3113bf18f8c8a8",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.8-max-0902__local/prototype_llm_nodes.pt": {
+      "bytes": 4121816,
+      "sha256": "6284e8870927bf449da784798f2e9d96e1ca467cbe4945a7d20b3827f076c1bc",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/NTU2012/qwen3.8-max-0902__local/prototype_manifest.json": {
+      "bytes": 4378,
+      "sha256": "bc57e7b7c3a16c11d26d6a82ef0ad3c64ad22fad37209b3497490c0491b8cb79",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/legacy__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "9c11bbbbdc6b105a51ba32921aa158a54d583b5e1a0f33189baef15e09b9c26a",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/legacy__cloud/prototype_llm_nodes.pt": {
+      "bytes": 34432216,
+      "sha256": "1afe953957435b48a835dcee21d14a871a154b5f78813d2215c3f7c57c5f5f5a",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/legacy__cloud/prototype_manifest.json": {
+      "bytes": 4244,
+      "sha256": "859c1457582624ba1f8c2ff42d5cbbcadfd86867e76ef6184109658e826374cc",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "a9ef55f83a85525ef5a11a71d8a38fa6d89b3ee08bb2d2c57b30dd5342662372",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__cloud/prototype_llm_nodes.pt": {
+      "bytes": 34432216,
+      "sha256": "e9803899c8eba8c9a44561f28ba05abd1cbb3bb4db085802e5d7c148e39ee27e",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__cloud/prototype_manifest.json": {
+      "bytes": 4360,
+      "sha256": "9818be0dd8a3b0e133aa02be5ecb8b7116ace969af297355e12eb1008c6a79a6",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__k4__local/llm_prototypes.pt": {
+      "bytes": 9407,
+      "sha256": "ff4b7d578c7f1c265a58db20775c867bc228ab18b11fb1db1562734985179198",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__k4__local/prototype_llm_nodes.pt": {
+      "bytes": 34432216,
+      "sha256": "a3d6d6d9c96ba3755fe040d949a6cb617f133350fb000a4c943449df835aa71b",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__k4__local/prototype_manifest.json": {
+      "bytes": 4131,
+      "sha256": "bc6ab434563e93cbfef5411b80b8f1279ea8fdfbdb66f23549e2f1ccaa6a6da3",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__k8__local/llm_prototypes.pt": {
+      "bytes": 17599,
+      "sha256": "89679cf3be0b9b4512aae1f6faf3413fb6bfacf5b076c3b3506994ff691a2bed",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__k8__local/prototype_llm_nodes.pt": {
+      "bytes": 34432216,
+      "sha256": "6a92e032042eb6cc5fae9c21ff6a237914b8503aa963bbe6a70e9ed8ec056a38",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__k8__local/prototype_manifest.json": {
+      "bytes": 4183,
+      "sha256": "03ee4378aba9c5c6e2817d23834203e8bd1284b24e136db14b279a8f8bfd9430",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__local/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "d10fd98c279741978cfe75e3ce7a29dc84fb8aa4d45d9983ee009dd8d00c5c3c",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__local/prototype_llm_nodes.pt": {
+      "bytes": 34432216,
+      "sha256": "32bc5a5da15773230d0566b8ab82906da9b181a12f30f3483b0c4fd8f3cb2301",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.7-plus-2026-05-26__local/prototype_manifest.json": {
+      "bytes": 4343,
+      "sha256": "1735611d576794559ccbaf5ea42ca79906f70fe50f4539edef119df46ff07ef8",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.8-max-0902__cloud/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "5f656a9be71c79d163c3e6e5b514d70d291b0a36f3cff784571e6e9a73abe699",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.8-max-0902__cloud/prototype_llm_nodes.pt": {
+      "bytes": 34432216,
+      "sha256": "f92772d5ef4a520124d8b8d948f575c0dae526aa2fb6e7df2977d8081fa384e6",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.8-max-0902__cloud/prototype_manifest.json": {
+      "bytes": 4332,
+      "sha256": "a81531dcecdea1762135067a6fa11e8396e036d063bd5494f5d19b3038ea54b3",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.8-max-0902__local/llm_prototypes.pt": {
+      "bytes": 33983,
+      "sha256": "3cef6c9e54fc7221ad80f4922077c8fd663a0326e2126d837bfa2dace925d352",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.8-max-0902__local/prototype_llm_nodes.pt": {
+      "bytes": 34432216,
+      "sha256": "18157129e349a97553b6d098c04f1d810e736b6601768f9fa4f41949424ac160",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/twitch/qwen3.8-max-0902__local/prototype_manifest.json": {
+      "bytes": 4315,
+      "sha256": "02faf74b115638da5ea9c44a5557390ee004d6e4724a33e0fae40b38cac9a35e",
+      "role": "generated_auxiliary_asset"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/probabilities/qwen3.7-plus-2026-05-26/cora.pt": {
+      "bytes": 76941,
+      "sha256": "96662491f6d6b5080b88ccfff027195988a62376358f2e28c211d1dba2ac1f97",
+      "role": "generated_Cora_probability"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/probabilities/qwen3.7-plus-2026-05-26/answers.tsv": {
+      "bytes": 860906,
+      "sha256": "be5a511f50a3bfe805b0d4f126d65d8dc1f4d2e52192bb9e1985844a3ee72496",
+      "role": "generated_Cora_probability_answers"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/probabilities/qwen3.8-max-0902/cora.pt": {
+      "bytes": 76941,
+      "sha256": "fe16be04a3fdec76db4a80adc6d0af4a026e36fa5d093c4395e60872ca81eb9d",
+      "role": "generated_Cora_probability"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/probabilities/qwen3.8-max-0902/answers.tsv": {
+      "bytes": 725243,
+      "sha256": "30b80ee32d49ac0dc229c35665fb4fc2b78f479aaab7d1827d6eae0b36f8ea59",
+      "role": "generated_Cora_probability_answers"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/cloud_text.pt": {
+      "bytes": 5547179,
+      "sha256": "61e879b643a11e26deb4bfb5ff0be1ab16aa6721afcc4205ac9d348c1054b17c",
+      "role": "generated_Cora_text_alignment"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/assets/cora/cloud_text.pt.meta.json": {
+      "bytes": 1124,
+      "sha256": "c2c0ec52f39ab7dcf32dd3251f36d0a3da082cd162ae7933d5d9bde0b1e65a02",
+      "role": "generated_Cora_text_alignment_metadata"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/cora/raw/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "179fb175940c1e468869f2493fa2e47787a54d9d223fbc05c49ddc7fd41d6820",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/cora_gain_search_20260813/cached_label_features/cora_cached_pseudo_labels_aligned.pt": {
+      "bytes": 77214,
+      "sha256": "3e92a13c58a1bd81b28e123a8c2fbd164d2e59de53234259c7e3a37b005c2f71",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/cora/raw/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "a6cc0095d2365ff159ed735d11637cb2e91fd406258bcd4e3a9c99f547eb1054",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/cora/raw/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "ed0b4839ff9c368af73d50ff0096b99298af09a1fe80b51ebb77cb8617272299",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/cora/full/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "9940394f88a958b6b6e35ff8c845099eb098733a96a29477b5640c06dbb494bb",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/cora/full/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "b2e7f4b43fcefab902ece1b9b6dd7e0fea1ea99de3be7f2016ee61e808a4f895",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/cora/full/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "4278c2912d14fe6410006c7755edaca1512a92531136bd16734dcfbbfac858cb",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0006/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "8f37d2d0e9d293423bb62c33c8a093074d89f2c5170ae72afb499e80cc909567",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0007/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "b7b3d2d47cde8958b29a4bab6cbb07d72aec9b3e00747ee759ab00aa55b497ac",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0008/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "d38998e216bcec35bd52db93ecdd5e8ffe31271216e7f8e2e03d03b426fdc435",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0009/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "44336c0292be5f87a085867bff0720d00d8895e8da09b9f06ac1a4e12ee71e2a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0010/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "ae4c31eba11bae3fd6e5891d377b45ab94ef8e956bb6b24c58b5ac5c20c35f72",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0011/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "e39a498690f47317d865eba8a9464e62ac045574a00a1c84ab5c8b3782c27f46",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0012/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "a88661cac10bf18fc9cbf5915fd276240cd309cb9e4998d28e6c02ee0501bd96",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0013/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "73427bf9756eb583ad93bdf736f06de1d24ffdf536d2729bdc339cf48f22e688",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0014/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "a4f56a45f6447f8c3716c627335ca5a3164852a7e73dd03758fb6ddd17a8eb54",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/NTU2012/raw/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "36ddf9269899419bc80125a1b72185c6856ac241cf08ebab46bf77ff15ccd7fe",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/tree/NTU2012/seed-400.pt": {
+      "bytes": 540897,
+      "sha256": "89800251ce50ad57bfc7a31d84a9b35b1806457212aec5eec30aa1b49f7e88b5",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/NTU2012/raw/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "b5de72d4b3b5595f6c951e2cc029f8a59b54e5dab67ca9530c681c208a408f7b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/tree/NTU2012/seed-401.pt": {
+      "bytes": 540897,
+      "sha256": "b3a638a27d12ea3b38151b6176e728fdf438ea3fa0b7cbab20466f431ca43c8f",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/NTU2012/raw/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "8da248ce8c33925e68b8a6953338560b5992007f6113e2f5a40908a5468b545e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/tree/NTU2012/seed-402.pt": {
+      "bytes": 540897,
+      "sha256": "b3396f59f7af2c4b3324043e9c830d126856afa3faaf857a49b37bb951761380",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/NTU2012/full/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "59c0ade35534f845eb28fa002fa36ecaa16d38d2d5ce14932ac391a2210ac308",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/NTU2012/full/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "02b6a246ce6e817eb93c9510b27d1f52490d482e66fe5516bf57ef9e5ea1afc8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/NTU2012/full/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "2844ea7f04792987582a34ff0b93466320cca87015234e4dabb864e501c1e8f4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0021/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "4f73549e4d1c25674b9615f7f346903105d4fe2dfe56d650f59f444581d29fba",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0022/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "78205a798a8b0b817d86edc9849d8e34161a9282a44e4faef5896d41ab4ef8aa",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0023/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "06748cd79944f926e840ea38d0d94af84fd324703f55fb0e70b0fc4d9b7ed341",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0024/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "5ecef1ac045f88f1a3050afd279030e0599eec8fade75f0580bbea856787c8f4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0025/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "0360247a062e16c6507f850fe2c3547ac2673f5f483097934ff6795d0f060daf",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0026/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "07790bdd2c078f8a1711aaca8e240bbc3c2cca86f792924d74de5f74ee7f29ae",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0027/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "b841e18122f53621e0d23e7af95bbdb9eb47f0247781b98a2e6f1a96f93c0651",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0028/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "53379349269c2b71afe5b9d6199fb870dcc1755e8b292b510c0588848c4978b4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0029/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "20a5fd08bb4d0c1c45e1fb3093d07c8b5a4ebf7df9c2d4639593e305ec0672f2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/twitch/raw/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "028b462daff39bd1d1ac9b509ecf2af78bd812dba5e5dcb292f8dda7a5cf8f69",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/tree/twitch/seed-400.pt": {
+      "bytes": 136161,
+      "sha256": "6288e775ce05032cbc9a64f963852889be3bc5a11ab1e67483a2b66a7aede772",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/twitch/raw/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "22442bda5d64cbcc21337e8ffcd22245e32ef72d931a1c03723fb6ee72316517",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/tree/twitch/seed-401.pt": {
+      "bytes": 136161,
+      "sha256": "5fdf9df89f4deadf10d3261b7b764f260a59a9a48ceb9cd3f0da4cc9ef34365f",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/twitch/raw/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "09ddfe6bfcd1ac9ca4139cb6826b1d5848d1b481cf81c53c99d18c9f9ffeb524",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/tree/twitch/seed-402.pt": {
+      "bytes": 136161,
+      "sha256": "7b65609a76abb3edd0cf9920600241abfc6aaf60af72a695c59458de30026a71",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/twitch/full/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "a4375b4e85f6f47d56596b1133d7627c3bfef129786998827b65061cce099b10",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/twitch/full/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "77dece04dcb294ef34d5ccd141db5372d971a610736e1305fbe0cf64d05d6d76",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/twitch/full/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "6105c4c51c7ed4fc72663cf3ac1e7ee658d7188a5ca5c5c5e0ef6034036806a0",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0036/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "7753f9d4c1628ac294e7ae6d7b05d465c38e633dd4392f322d4cbe75db8553c3",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0037/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "e73c4f7b2ddada7d503df6c1bf867679ac8f57d47aebf2e6dbbcfbf159c6d531",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0038/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "133588be251f42a42494adb4fb8361d84b72e3b0356e29ea4878108ea6f05f06",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0039/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "df4ed42b244efaf37d4e88534fd072e570ba4c492997c05aa3b94194f875f1b9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0040/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "8d3629d9a62b0e952f72026aaef71ad44c6d4ce23ddbe066dea62f713df8f7ef",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0041/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "eb6324ba4f149ab21719af7a5f6620ce38d6d632e2bfbad44ea197d3ed8745f2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0042/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "6ce15cf83a2715a5f5891aa9e00a09a79e912b68e82af6ab0871e08b9ad40bf7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0043/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "2aef55347d283329002a44493a60b16ffe8c14fa55cc257003ec65363aee5301",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0044/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "7f8648eebd8f9d4c57fb3b2f630aa27daf1d52bbfcc14565d6e43f33c3f5b0d6",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/coauthor_dblp/raw/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "be38905be92a0c74bf420c07153b1c3875af4728f17b1b8e033d68650e18eade",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/tree/coauthor_dblp/seed-400.pt": {
+      "bytes": 992929,
+      "sha256": "b8222a2df8518b163606f2626afae62ff9e237f45419151b7505f07cacd34fa0",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/coauthor_dblp/raw/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "47b855f763d079bec4ed5a6cea75d955750b1a52bbb0b6ea3a27cc60ae166c22",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/tree/coauthor_dblp/seed-401.pt": {
+      "bytes": 992929,
+      "sha256": "9b37d6acdf2f699c6cedffc314a2b3d0492ebdd3c57c3b2925e1770fd992314f",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/coauthor_dblp/raw/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "cfec5d4d3db318f22963ffccc4eff31a330a25f3aecee7e9dca5e06fa6989c92",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_v1_alpha0p25_tree_llm_20261016/probabilities/tree/coauthor_dblp/seed-402.pt": {
+      "bytes": 992929,
+      "sha256": "750a43640b8fd23062f04d80a0df9d4466fb99ec08c41c4b76d032de80c01dfb",
+      "role": "probability_input_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/coauthor_dblp/full/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "28b12c020e23441e468236600c19f98af0a7ca036d28a9c98b4e955ce8ad952e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/coauthor_dblp/full/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "be6f173acf06c004622a2a55b2e48b6f59a6ffdc1c47b6551c70f7bd0b13b14b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/HGNN/coauthor_dblp/full/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "be7abc3b2ecc9565ed0a212e90586acba793ac5e454108cc93648844b2f19056",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0051/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "4448012d6fae4c81e449963e3af6ef9a5672ebcbfaa46f020ae3aae729f5f622",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0052/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "fcfc3278b4e8ea63f07743e4dba110f456034d21e8e558df1013d0a95b5d5184",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0053/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "719a23a6507876ff0084b1cfe1c38673b8b2423d09491eb0359374e97a3d2257",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0054/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "8419392ccb22d801dd0970df6d82b6056cfd150720bffe5e68c5c900d3c62e91",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0055/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "d97cb7fb1f97f0fc268309b4c979fb79b2bf607caa27634792e21e153db28a5c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0056/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "9dad4b02e5dd2f7fc5e15c07b400bd7eb0be54bc71a822efce73b29f7b2cba80",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0057/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "e79e12dd544f1d46c72907e1c19f6903dd55f9261b77132da7b2e3bd11d5404f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0058/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "b4dcd97eb1e3c1b36bfd6a84f158b323235ec8a591c969d55b1f015dc993c5ec",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0059/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "33f7a2fe66b2d8376301ca6111428c994daa3a417d9786fdd3e93f0d8df5e61f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/cora/raw/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "6a17d7632caef9775135718edce3846cdeb1588bc2ef640d192d0dd72ad655f8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/cora/raw/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "f75a9cf8c906eabc21a6cb342ed54b8c47d074d916dc54b5470c818bf5a5d1a3",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/cora/raw/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "a73a4c2c2fcab8bf6d9552551da6d7002237d8fac4328113fabccd1bfaf931a7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/cora/full/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "73a3a1ec13edd997c555860bdf5882a6b12dff0492cad278ede89ae03948bdd2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/cora/full/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "51a0bf174f94d9295526de3e5722a91fc751b5585142d76ae1873ec3146af1fb",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/cora/full/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "038bd76de7e506a96bfaf74cd6730d218e4d1db20b198a8c0de8530920d5457b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0066/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "0fb04c48cacce6b284d31452c239a71dcd765169db160e3557ff01a8500374dd",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0067/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "559448d2b2cb47fab86f14de58a0dbaa4e55b397269629a44db02c478da9d9a1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0068/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "dde5ebd32b901988f92a8bdfe6169b18d097db48ef0699874c311c71e185b96e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0069/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "257db0aca17891214899a3465068e6503c4229067f599fe37e3c205bd456bb54",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0070/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "63892d3a8302de72eb88973dc9698ed32670a8bbf9ee8ad0e10cbd9b62108fd1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0071/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "849a41b6f552358345ea4f57c4ec05944626758b8b9b9f3a8d76f07a545c7ded",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0072/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "c8df4d38c4efd45ef4e777c3527784772f5ca95632a8ca7aa3aefdfbe09cf9e7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0073/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "f2317703792f5bb6ebceea7d3c62acd17fb9ff770b3f4b226f85a49e42e2d892",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0074/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "3ff035268114a029f6754fd283c4139c28f82f0a2863bf8a3f1a30cc4bafc3c9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/NTU2012/raw/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "4c7c50df1af5843e8e125d746dee5e755b17f1f30a08f36d7c2eb20f7f0993df",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/NTU2012/raw/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "b70518c5818900e3577305a110ed7149244af34eed6900406be104eb234ffa7e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/NTU2012/raw/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "04c85eed96ca933178cf8dbeb3622bab27b1f8e57a217ccec2ffc443362d3a19",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/NTU2012/full/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "2aa59949f52fbd7ddf3e5f44b6fdffdaba165a78a90786b1b4f15c24c2ec7f77",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/NTU2012/full/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "33572408b17bc8fe31412b24033bfec7c015e43ad77ceae0a6ebcc080c9f096b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/NTU2012/full/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "a276c1ebebd5022c2567d94d94491a51333df5552d529e4d631ba5e05648d5c8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0081/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "8d0df4c384831d1866ff63638557d7877dd2ecb04ea39c51af801aed722055c3",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0082/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "cb22d85f0847312536ff7bb80affdd4e404a5af09380c99e5cf5a3dab78ae841",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0083/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "24ceddc0f20e0e28ae89fdc8fbcf22a5e8f8a3055636e6adb72e98f09faf6c00",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0084/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "7e039cb3d9db19ce8b788e67dae806919f2e67072f1f1e77e667bbd9182e626a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0085/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "af696a1726938a342b2ed78c2df71e592ffb4663d7ffbb5502567726c8434d6e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0086/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "90256c3efe876c7372cd9eaf473f095c5f6fb0e87fa3107037543ef5560d97dc",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0087/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "8988ab54179e327c950c997ee83a3a6bad593c5cb769eb905bff994d852403dc",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0088/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "b58246a02232a6561a238ffa26f3deba0edd973adafd6631367d1d88dfb9f48d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0089/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "3bfb9005acc22a70315e99d2888e0cda04fb1f6755b3db351b214cfc67999b7c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/twitch/raw/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "0cc7708d74cf3b60da5c296352b60be7d78c5eb751bb9151abc08b40c9bd668e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/twitch/raw/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "c8991a0ce143b1e29e01d4cd0f6371983274fbc9fabfaa9d721199b0e11b3b17",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/twitch/raw/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "01bb35cb993c166c23a3053aeba8aa8916274b94ae54e616167fab0d14d173af",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/twitch/full/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "6bf8b01f0397dc69bd35c676545dbcec634ab5219321a280f2907137212cb9c2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/twitch/full/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "63610be5d4ea9ee69532be5c267a57cae3f22b1fe3ed3ac5bdbfdef8b788585f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/twitch/full/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "d5d7b42853046ff4c821516147065f3c773c3fb36bc5b76481143c0bff6dc9ec",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0096/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "33a3f9768bb0b2af32999eb816203231ec05e0d2911abee4d98ee38d334b8b82",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0097/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "64e3f5f271960fa7b015fa964b9ca42165619cd0e5777af803ba28dc1b85b723",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0098/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "40326d985f446435de4f85940cbf5ede023d02b0413ccfbdf2427727b28b0ba3",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0099/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "4b2f8a1f86cff6f4ec6f42daaa793502523447c63550a115e932f1289277b81e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0100/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "fba3665840c8ebd1cc9bd0c94bca587e058743b53ff6d130163035190a59b82c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0101/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "dd486466596f31db9fe2c987859b9518297853046486286001d169a618c51b0d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0102/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "5f39f7c5ec6973eb2bea4607a7da5cff3b86cb1eaa6e367f40f768f9d51348e0",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0103/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "65929359ce8ef83d2f9afdc4485d6e6e038a9b5ee71821fc564fd599a28d823d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0104/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "c78129250160b2ac7fe21ad0aee0f5e4f3a5eef9f395fbcb223285508ff291c1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/coauthor_dblp/raw/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "728b84e0fbdf031024990fba51facf07b0adc9d744d83e3f4e3b283929974914",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/coauthor_dblp/raw/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "24fc3f6912acb251509a1bd1fe5a4797f716a0baa130df22dd1d35b16bb91541",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/coauthor_dblp/raw/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "bbf5e2feea9862141f2afc73f402ba533cacc89e41497c1541c685d697a1a811",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/coauthor_dblp/full/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "8c1c47a7afa38cb03b4e811542137e7dbe792e154332e12f8cfbab1e663e0be8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/coauthor_dblp/full/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "d634dcd5efef148ad57d78e7fdb74a401d9313cff12b64e291752be31c5d60d7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/UniGCNII/coauthor_dblp/full/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "8dd8e72f710ebb16f371a5b901ea350a5189988fb570a682f21efdea5649b078",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0111/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "a321d8b8efd3f7517269009c40ec800b6b92e58efca95862312e386cb655f714",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0112/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "254edb6fe9202fd777e042aa30a2f32a9e49b1c4c6ecdb4b48a2b7da0f19839e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0113/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "c34a4a0ccc52e403b8625578c439255f38575913472bed5f6699f296a912285c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0114/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "bc767beb2dafd03902e6ef253cfdbaecb39b789cba6afbb8a9a68ccfd3ce69f1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0115/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "6b7e2ef2b5f4f33c69f4d8be2a05c1af24ecdef37fbc4c39810a92d3ea240746",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0116/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "2ac8817a125b728dd11408eee1167ce0ba4156c08d9bc86cb41b889d112c7c56",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0117/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "99e9550e728e0a67ad6b3b497b5caf4659af64c08346cb49f80eed36e68e0815",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0118/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "930ada9ebb0be2acee8f0071d640bb5c4cc4e360aa5cee8b657dc307dcc4cac1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0119/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "3e8148396c9c29e0188ad6f4678aa3e9210a44d42ff6d66118867ec502f5cdaf",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/cora/raw/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "d7691b0762f89e21af209c605a9f09103fa8e674ab68bcb9edc5ae07443e7850",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/cora/raw/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "b9ceba9946dfd84d06e10f1b4c1baae0a337e017f9f25d6a1b65997e338edfa9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/cora/raw/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "af46b1e253055dce186331ae38ec680bdca5c0cdb5812b483a45dc25bb397512",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/cora/full/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "cf93d801087d5c1c5fd7073f64a2138b3ecffb200b212527ac215e51e8ef9e25",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/cora/full/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "516e176a3424a50d5e346052e91d690d21451d55c8afd3f0d2f4ae8808690554",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/cora/full/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "ce848bd123b956ce988baaf7a51e031f9f2d3a6e610cf4cf04467e848bbb15a4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0126/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "e3d65beef43fea967dab162a18b4c88f84a85872ed48d9400a72aa37b434f032",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0127/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "cfd527ed7f11d60ba08f5a57d5539770c2f7a529240742a00a9635a5df8c4b0e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0128/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "4b61bbe468f583287312fd9bfdd26a736526f398599bd6d1bb79d1da3f9d6127",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0129/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "b09012e0054217c383c33d67af71672ab496ff4d18a2355ba3b2eca12dde95cf",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0130/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "64e9f1b336cc94081f79248963c8a68f29d8ae14644c91a9a39a8fb0ae65d86b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0131/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "50fbf9981e69ba777bbfee6359a2de91e8a6096ed67bdeffa6040eacad28ce63",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0132/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "5ddd848e9ebb9afab7d5edd38eda41dfac98130c3a405e20addecce2834d5854",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0133/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "9d5361ce3857ce6a8ab01df1f7564f7b84a446737053e7fab139b4f369a1a5aa",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0134/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "26b1f04d83950ccfc12e5b0838ff307660d9381e8a7efd66627403553753873e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/NTU2012/raw/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "6510f21f14ed510a5abef076c5f7262a6dec9d9a9d61f7bc1807216f6ef0b59a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/NTU2012/raw/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "cf95cd44680d668bc773c18f9d01a9791bc5ca9b778d567bd97b33499d54cf50",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/NTU2012/raw/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "f29bdb9b0e1e87ae14127ac581ab77103eac73b857706699b727575c0e09b7af",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/NTU2012/full/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "6e7e3fa2bb3d0669e16e37b6dc9b63d57f3823bb3b19dea73ed3b706b2033d40",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/NTU2012/full/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "7d553051fb95b663ece8652e1d33c9f3c5a087834eccbfc46cfdb7c20a98723a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/NTU2012/full/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "6bdea93768299fe160037c7b8d733918e264706ea13d72622b17028099193720",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0141/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "e7b2a2840827eb1148d7d37c23e0c630e5908a220051497df1dd0c7ddc11c528",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0142/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "2f69a2e98734b2f966fb18fa74643ff005b0f28551c015a6c9612135c18c2a26",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0143/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "22f782c3c50b86d9b30eb3d9d30c880dce4cb057fc6e1067a9eb41e74592fc42",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0144/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "1123e1ecba268199fa1607d213f50eea9092729ef4c5fb5fb8839c2635cd7746",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0145/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "5ea90ae93efb5292b7ab828c19990c88cd57ca86ea34e78474c80d3a3426718c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0146/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "ae9348a58163119f9a2eae205ba33a51cd3ab86ad3f04fe738cf8dcf869b0b04",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0147/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "825cd52f473d3bb16fe3e9b6b942ac469e4e83bd2c3318eb80d12cccf9ec8a50",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0148/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "d8da38b54985774d49e4eee852003cbc8bc70d0aa294ca73ba798f0b3eef2d48",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0149/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "4e22d3c8c99217851784589250114f6499be26e9f14a1ee3925af3326bdd89c2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/twitch/raw/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "20270e9ec4485c788676bc4ed957752797bba33a836e8e65e3940f616cd2e4b4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/twitch/raw/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "07978bf0434d1819598f03122105c1d70306904efd2407a3e576cf7554368b0f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/twitch/raw/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "6c3efb6f9d7e9679008e17a2ebb24df722c6457e7fbf1396fff1e3684fa295a4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/twitch/full/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "05f0872db1e3026b1bae022abac906eb409f2da88162ce84512d7cbf146c92a9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/twitch/full/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "537df94ccf33d30eb0f10373eb50ffc5357325e252b97f507219fa46bd02af23",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/twitch/full/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "0f087be80ad24c04c28db264896694775710a3d760aaf42daafef8ac60942b62",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0156/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "7f0489aebba8e7e10427b84441706dfe7dabaac45139f1a9b48f0fcb26793ae3",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0157/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "7ad181815d8ff0815aefe99d1781c7b9aad73f999df9dbebe4355aa9b3a25aa5",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0158/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "bd8e3589f07c2696f12e8fdb9e89ca2ad469f0081050cd5fd9fd145508945897",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0159/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "fa9071b370c492080daadb884d722836388f48287decbd81d5b3f98cc07c9666",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0160/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "5813cde25624904d30e126607f142c63b0a49b6e339a7e59805e1f40a3cf2482",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0161/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "89cb53a9dbeeff718e022b845aee9c2fe08bdb249fafe2f8402e0ea8721d9bc1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0162/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "2705362a773e3fc1e25fa5a0a615bbdb0a0fc0213cfe6599b7c58a536b619233",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0163/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "6a64cc84503cdeb80ff3da0d3d31c694dc9bba320e2eddd025c47dc489010ac6",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0164/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "f6dbbd00877460a9c30fca6ef8b02e8e8db003ab0a32b9cbe6e394737bd5649b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/coauthor_dblp/raw/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "b1df8b6153db8e7ab26d4a339458c41c56f7e64074cf71dd08073adbcd589004",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/coauthor_dblp/raw/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "ce40d6c3e8bafac680446d635a19cabc4d4e4b132d9b23dff9d2875e61e44aa9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/coauthor_dblp/raw/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "756014e37bda0e49a122ff5a87c2b6036b8da656f3817e05348cb1d46a49572d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/coauthor_dblp/full/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "f6351458178a3292791a2f4ec972a62d84aa4128557e8df4ad3e74773f9f7978",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/coauthor_dblp/full/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "68327de115c17b5481526af24c85c26f87c470342b84363a1bbe580568b67f29",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_all_backbones_20261016/logits/AllSetformer/coauthor_dblp/full/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "3884da8ac9ebe3802e8ae14e23c971020c31aaf6f251ea1241485fbf4798ab79",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0171/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "fd189ed8dd0b11b815266166afd625ddf090b8ace50f432a33f6b90b3eb27f18",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0172/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "a0264363a23994a2a88d25098bdc8add4fa3fe965c3752bf266f210e5154d610",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0173/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "7e40d4d837e91de89e4480da381012e70aee0f90a8c6bfd5290773d83f290706",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0174/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "8266eca19af6cc3dd881db8dbcd08a8578788d357106e38759af99d7963b534c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0175/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "e6145a184b97836c3e3992b7fdf3a4d5896037b4bcc8a252876cc4a010780dfe",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0176/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "f6b1278a578b988242e4e565495d94d40a153a8be503dcc54d67d87c8cd4e21a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0177/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "b36246f36cc897c19c5e887f60c292bb7a84e30bf12f0d9c4b8c8bf24d58d705",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0178/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "a25420bd27d917a9703651758d30c9774f47062c96b6afbdbb73f1c6da89b49c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0179/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "1e551ec0b7a648d218ec8952af14776c59d80cb98819b446e447e7755f277354",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0180/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "bf0f9b245128d60bffe28fed82f990be037ab353efd579f1897f066e4d96f2a8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0181/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "5dda98058cff20a8d1f80c965695c89a8b90278a9e8636105c78f9bf7a01cd89",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0182/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "bb7e94a4054620da91c1d55d772d05d3abfdb892b773dd55808a913fe7989647",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0183/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "f4c8365cdb9e20e5bf7340923711ad1857f74b8b6d6dd2d8e0457ecab5029fab",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0184/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "9bdc7ac308b97c0db900c1fda215cab29f6e89c4351353a395710de6919e4b69",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0185/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "eacd7504d4057b25bd5530eedc0552d0746c8060ac4a03f90f28a5b418ee4628",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0186/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "fe4d94a5f5dc4207e7539c5f0e1135a0f5ad726ce7e173cdd4f2473dd9cae996",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0187/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "cc55d46eed461e9ebcce33ec4ff3624d6872d9ab0061a1927f863d6e16e4307f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0188/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "d5d050701f0438b2ac021d8152a35d373e19c18c388019b1e1620823d5a40f2a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0189/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "5728188ddbd31298fb7f1782ef64a61dd22bfe252c04952c60cffa0baddc3ec2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0190/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "f7ab418f0ee57bec647f6324a16b5c3d710728a57ad114ac34e5b1fbaefe0e76",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0191/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "4c1d18f634bb3c59c887e9cefc72a95c07e360816c1aa108c97fdc4ec60be0ee",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0192/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "2dce70cfe61433be7fb267b8a796fbbc3961096b441e93fec028f25770868fa1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0193/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "85e56926e77059eebb6548df2892621494d7ce899b5922e67a9e9ab8ef74eb2b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0194/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "3efbc66c0914b1de999683a7c2165e763d34aa3479a14b2b47434aadef75323a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0195/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "8938b25c7969d4b9767bef8deb8cb0cc9bed504b7634823b572d9879e36ac3c9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0196/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "c65ef6ad885a24e44fdc532a1ee0db853b6fcf447ceb5505b68c124d1db96f85",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0197/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "77a3a82d19c0cd367c8fa813b4298e367c067caa6388c938e25e4309ac7f4a97",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0198/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "b0f02e6d7f0dc59f7685da60da5028b71f43ee6199f5c82ab2d99a8793836c86",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0199/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "4ebdeddac66ffecf241fe050292e279089522e98b97c6889e408c70dd2481f3a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0200/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "fd0a49248a529ab2d78726d977714a0419cf42357312fd47a8c492291275cf41",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0201/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "2c90c2b57440a62f7fa20b5f58c50540c7e51cedfced24892ca928ed37248775",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0202/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "44c44838ec1e2894c5a6aa25a12bf72eadb4173d4de7e38a49f732005cbb67d7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0203/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "a540d2cfe548497ccd49d22e6b00420d01de226da82149c02e7929140de9fc2e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0204/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "87129a34e2cc2880aba47c45a1c5739c68acff2b805c38ce3243182c2278f3fd",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0205/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "0b7d554e77aa831184ad4b50b00af9283363e4dcbc6e36d45446aa39be8c5aa8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0206/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "da519128f537f5bc4a64ca43933196bc2bfa4153bfbb3fec9bc69e00bca2de61",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0207/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "47defc066fd7a140faf865864a87c0fc135d02ff0c2f8fdcdac36e64b9f6da88",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0208/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "94c94dc228cba519fae9104d342a34730a151ec8370a59bbc9315cc08ba61ea7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0209/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "824e0e3b191b70fb2414a06a73f383650796bd442a4a4aa4d4bf077f8934a0cb",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0210/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "cdfb793e17c692d9b19935b0f315dbb3bde8118fa73e4a397be07509a9f02343",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0211/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "85a3c40bf81cde8e408aa9737b715d2d0aea7e173589eaf2e5e2bb67583afb59",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0212/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "b70156a40ca8ffc9b3bb8cb0dd023281dd51e1f532b68219688f823c33f9f924",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0213/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "ac559f0754f0b15af9dfcb13904f8cd897716db0033f643d087d4061961c7cb7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0214/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "495f580b991ca83fcce88834ee2349dc38887ddb935c3c62721fbcd648242357",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0215/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "e297f994865a686d92204b877cfa7c5aa4a12e0f0f5acba8d664eff4eaba7f60",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0216/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "bc15434464fe292210b79f007be1cc24d3383e6cfc1aadbbd30e9e434e7fca69",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0217/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "dfbd82f37aaf2dba7fe5cc32ef93eae0e0fc4644bb41437957fc604f21140605",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0218/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "390dc23be8296a325e4b162fd448cdcaee9794cd01e4d2217219fc71be1d4444",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0219/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "bfd538f819af0834827ec0658b750ce3410907982ff514464f5102fb704a604e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0220/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "ecfe143b1f5a0c6563d1abd222d2b9255f9c54589e6deaf24ba55ac149aaac92",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0221/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "f44c59fecc9449514a42777744b2bf222afd22f256ae79e37bb1a4f22351d1d4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0222/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "0fe8600fb537771bf84bce9194b98ad6233ef44200abbe248c0ea1831e9cbe67",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0223/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "6fbb0ade928eb0a547ae07ea8d065b97fcf4fea0dcae6e5821704c068ac7aceb",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0224/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "6a9039120c5e71fba4ece2b4366179cd1326030693d6fa2ee56849c24ff5acff",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0225/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "07178314fe110e9079eda8b021b3569f4cb774cd5259e8badade4bdc43e57dab",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0226/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "264ddcf58228ed99e2fe6050692b76afbfd65778bc3c2acae6680d13442a5c44",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0227/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "070c675d0a7f1bb4eb086c860326575cc99778d3f6e091bf9278c9d1904549d2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0228/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "39a5d1e5fdd12a7b7aa35470ef8abc678d01e4511f6bd69b046709c5f5205c39",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0229/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "23b7034a2eaccd5aa966661d58ee4aa2758aba119bd9042f4b94492b8e59c5c1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0230/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "6ec71b39e2c633f79c273d9ecafdbd088877d3c2e51ad83893d815022e6e1ffe",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0231/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "8dbeac85074f55f002f74422000541d302a9024fc76ceccb50e190e25b51ad71",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0232/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "8441a207e30176d0491aa3bb080db0d83277763794a4fbcd01fcf4c79a49e7fe",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0233/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "d456b34b0df11d7ded78dc0d8e18caaf090698be35d1649c202d8f4b80389fbf",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0234/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "bd9a69562d1ae5a1714d85fbdf51eddf30c9863c4d9a57d81f3060575e84182c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0235/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "12a26f696c629a3c8d48ba6cd768d43f17aa0f8174843d0cb46da3a4f996a3cd",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0236/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "db5dc98d17008fa780e5f01d802ab6e12812e8015f5b85c4f9d02e40148d930d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0237/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "07053091b89a8071e7ecb62e12b77a4abe0398049670cd93e3a98aac93850536",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0238/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "863f0cc9a95cb64abffb3a849e06c28d6b92cc944874d1e55437f5f8a0d9ce66",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0239/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "9d756cbbbdc657a57746525954053565bdc7e7173353d52653e226966ecaa305",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0240/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "9b3f4cc16929d50c07246b5aa5a3d0d1eb8661f77d2f1b0a4c966d1cfb338b56",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0241/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "bdc46631c6ae73e1680a90a12db96b0fc995f8113b95622b9947987d8734fed9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0242/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "796d3492529bb6bbc3dbe6dc4f816e46cfa1c96f1bdea902781519de34ed21a3",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0243/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "7586d046575d0c73a1e9e3254f8df196c90b8754a59de7e3070cc0ad879ff669",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0244/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "5634cc447e7dc7b479ebf777a7a54aaa2b5fef803e29a5e611d5895e471d6c52",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0245/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "26f552970907e9de967aa7d4aeb81f5c51809050065ab76a1ab2c5a5af3d0496",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0246/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "e09621eb2a63a0d509cb7b0f5abcbbf096a4424c616b257eef3eb50336ac5d7c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0247/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "e2b7d48653a1636107e03bd5c3a02e58e391969e0e845a6a5195631105d8d83c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0248/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "facff5c63ade39dbc9425eb9d0f1db052bd4fde89d305b1a138a7503e8a4cdc8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0249/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "052656a5dd09ccfcb9efd1a24bd0247b4e2fcd3a0bc116d158a2b9682d34694d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0250/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "451bbff69f77cf6c0c2c3170acbb71310f3b6c3ea1ce8c56e514016741d63136",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0251/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "09506df154ab07cb8577c97649607db3e39a99ba5de102fe737bcbd53dcd51a7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0252/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "389ad9cdb532c82242f905431aa2e62cd631bb3cb5e1fde7f41f4aa4555f25c6",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0253/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "b9bdf653541a6d5ffdbeafb7402d5a574f46789497d22b5fe74ab323781a5d16",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0254/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "bc6512a35e40e385344fe8eef39fbd4df1c48cf651b3fbf9d996acf1fa1fd702",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0255/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "a1481099b5c0c2eb74caff8c8035d0095e45670b70a8253ffbfa19ac8948ce5a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0256/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "a9757fb431509599d5a46706b24712ae891ee6211f9cef41abe13c6b0c1cf42c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0257/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "e3766e75620d1e37cab780eaa362825435b2d459f509e429c77b434b8c6b6ae4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0258/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "ac00f0c81be519cd0fb27f9e0e5ee553c3125d5e42a2c674ee27337d39dff2d7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0259/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "769e335d1835ba1f218a17db8639db8fc47fba978e6ebe09d8b5f7d5feefd019",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0260/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "a760d2b8d688facd00389e197ce4f0b2617ace6413a41e1ac9a6098aeee9411f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0261/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "c060dcf00ade2cccc6c81a36c8d1ae9b0eaa01ffaec2aec56b1e70367f9772b5",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0262/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "18830925e7510f25d19827b11fda378397cab6cf532a3ce2af38788b471cd88c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0263/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "47d393b8d5c263d9cf84cbb6d4cf81c9b5f604b13cfe59db01aa5c905ec83e52",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0264/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "7c02bbf2f44eb2e3e3a2c12a4b3588324d01dd6a49b697e616e09511c40522cb",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0265/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "9d1c115a0ca077de3154ae25fd8a9d5575ac66a862d3e076ee69bd40915223b3",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0266/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "6a11838cd120ef8171f979b425f738ed49706073389292fd39d3276b4a5690bd",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0267/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "944d89fb580e3c1949aa8f95500d59589f5b03711a231e863df782689c8453d8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0268/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "74c8f753d1017643e86db29d8057f318a1e17b51bf6af930c4d06a4e61d86f28",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0269/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "bb5da5b5b46d0b7ea4788d8b7e0fdbb643007d29ebbfa36790f62f4787b135a2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0270/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "7014c3b0a22d56516bdc727f5bff979b99919d7fbfd9007ed43185d25f76149f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0271/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "31bb8f3363ee2ba08750ab429b1a746e05c9c094f1a3324d69134a1a8aeb9684",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0272/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "07318619e3b57edd7ade33fc08957973ef790d67567c104698f17bcb00bb2f85",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0273/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "7282f1f9bac45d4180ab4cc232f05a305c5580b1cc20be8e0813ed9dc74745e7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0274/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "3d12b1faf00b9a665cded5644cecd2330f8bc2216c23bd33693ccf1ccbce88c0",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0275/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "ac9f985970ea116819efbb1d66bbf7fe450b2d79cab99d6af4b22511d0a06991",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0276/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "2ae56f4159d1a49b3dd815815f1b15a4469c2e24b6a385a1bcf7d0c15916640f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0277/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "f7a4c5a1456679a3ae753b7196531607d9112dd00c4bc69f17dc268b1cb69056",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0278/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "6404a1c35169d8877f32bc9b5438f4a91567ca283368d219c6bbbaa7ee724999",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0279/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "594c599285a6345a2c01f8b653cd07eaee05cec0552cc01897cd201fbc377a57",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0280/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "5224ff3f876da0bb291bdf840a6628b0845c78d2b5dfacea5101d73900270dca",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0281/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "cbc322f8228bcdf6f319716b7f2b2323f07f59ec0b5acb908ed6365c31677232",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0282/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "a0b3e389b2d38e474611b6cb57fad84654d290fc4b62bda1322aaca7a7b93e47",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0283/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "d1034288b3e27f984206049c778aad8b79d09599826145dc55d94a3591923c3f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0284/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "ba3e1b93331c03c885342a847e78628b7011536aaf23509440a288c8cfd27a0b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0285/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "54dc8e9e8764d53a78407241b87cd5a9ea932ff7b993f8303b815f69c1b7fd7b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0286/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "38be9d3e832a8ce9ad71af2b551f1e24e172a4522385821d4dab18a98b946355",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0287/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "4121da5b50e15954fbd5608201288ab2532a1291fb2201be731a2755f72eecd9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0288/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "37aac438e39e2511fb49545b62ccbcdd000943ee934f442f88e361e86f9f872a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0289/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "19514cc9cbe37afaae165ecac70d90e84bfad7c9090963930724dabc02457840",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0290/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "0df6d94b5768b76891a642c150940590840eaf1ccd8b05b41fc4f77798dcbd2a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0291/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "bfa4c2e2828519f315a3a6354f9a40e2037165b8b3ead28cd814d2b66aa07b34",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0292/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "48e0510619a4a41afbf0028c152486dbb24390a11f96e8f34e5178adf087d593",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0293/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "b0f578ceb4b047b82580a611e91150ff7559226e87550db49667075481a021a7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0294/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "c12db5afc7b5681cce23cbe50ef36a82938d0022031c00ea5676e99fede75895",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0295/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "89dac16c5a85abb368635e2ac9bd86ab3ed0b9a6b35ed97a44c433d2dd9bf89b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0296/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "6ae57c7a9955cab2ee5b1ee72c1b9bfa8933b80c6c6252b06f26dbe4da633847",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0297/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "41c092ae5d44a8ee739b5f21aa8d0fc6a8e5fcf791e21ea74a6108323f19a847",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0298/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "fa794ca25721419e85e52b8ccd2ead65f2c61737d51887a474141cf0c91a9431",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0299/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "9947eb1ecd52f3b0aa3532af5b54f202f23eb87e9565a23c38c1a90df0714c76",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0300/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "ee20603314bf3928ec5f9f02d697a87ea563ae1369bea4ff44770188dafebdd9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0301/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "0bab2a8f6c0d71c738e6a82241fbc4bcbb8cd80a0e8fc17eb2fd1d4c16b3c3b4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0302/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "666443098a342b4d5718c3e50dd23b675e977f51ef4c5c589e6aa74c5919f81f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0303/NTU2012/seed-400.pt": {
+      "bytes": 547352,
+      "sha256": "c6d2b91f307f11b39da5f0c8c458de3aae13b7fcd1bdc4999bc0e4c0ae58efcc",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0304/NTU2012/seed-401.pt": {
+      "bytes": 547352,
+      "sha256": "c324f6501bfdcc200575a67552972eccb4bbc21989adca57c0d25e642c95444b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0305/NTU2012/seed-402.pt": {
+      "bytes": 547352,
+      "sha256": "786e8b7cf666da5bd1b8b5e3d31d9ee9260aeb9154211494b45de17cb987917f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0306/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "15794fb046fd53bf43f421cbb58bb88e1facb34ccbbf2da032aa37aaf4dd2942",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0307/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "0ab261379bf7984d462538048021c017f56881062b8456a13499d532a5828947",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0308/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "dad1562122982dfe573650ab80e5d2bbc16c4ccbb1df8492f9fbc7a8c6b898e8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0309/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "9182399768a27da1a6cdbf3cb374c7e7fbdd4878218cf97c83fd2398aa7c0aa6",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0310/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "057a37f60816acc2027b90aef54dac72de6ea9d5e0d1d91d26672de4f475a0a6",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0311/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "26e393ae0a4e540fe5796076f6198a46a5bc317d8093f91761fc4d64fe70cc25",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0312/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "2f7118ff05c7cc92798e493dd14f97a241d21886c995585bd768ba4209029f4a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0313/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "d3a8fe5953434ef259ccfbe5af3460575d2027310a18c6b938f1a7dbcd500f6b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0314/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "0b0c164102c1ef22093caa454e739aedcee4dca0f7daed2e655d304bd3efce7d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0315/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "97eeade05518876dd0b7326ed0f440820760e815e3dda57e92de012ea4fa7211",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0316/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "22c393a860192ac051d9c436e3f50c15534011de0786026fb3b89ef974184153",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0317/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "9a3ab3ca3630ef17684b37c77197c6890388b4d5d51666a19eef280a7f1d3dc0",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0318/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "35e89037505d8b6beec95202aa231b3bba0037d88be4e6756cd1eaa71a677b7f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0319/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "c2b007eb64aed1401262af4118ec317dc9f63c3fb67a9b27470f04044f61d36f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0320/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "61ece5a07f1a578d6b455a5a04709eafee4b224bea43d682db594a4f7e07c6fb",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0321/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "1c1c9c0feab3c4915619c7f35fe2a776ca65bf9104beac88f2563e525100b769",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0322/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "a5e9a03395b8e3d0f20dfe48702170dc7fbf5f716f800d1ea121ebf091614a02",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0323/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "a0b5a2dcab93cd5c4af6e82b8f89c7b17e7c77cc8f905238936eb22fd695b4e6",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0324/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "7409fd2beebda84c8afc445d11b41218f69d32ba867599ac94c8f8ffd637f202",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0325/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "28f0d3be02e9ac61c97b76b69e341d6c8f99c2e082ade0c38a938a8a9d3abbaa",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0326/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "2b1f4cab6c886da60751fef55e7c691da9067f7c155a0de2ab0ef67298de4bb8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0327/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "d6eb7fd69c82573f2c99cb7bd6825741c5312fc09d33b09a82104d5d367f0f95",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0328/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "b2c9bd7556ee8be44bd963fd1dac0094d31fce51eb438c3a91c30b7707fee159",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0329/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "5a8ca473568720cc1ecae2c4860639f8e3969a5c05db078cc854d961da3c20d9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0330/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "d64a977f0bf2051c95fa3db0c23de17ee505a0e991bf57d558673e5dfa39feea",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0331/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "0bb9607f90cfcdd8baa450f37dc77a277004546769247ab02b494bd43783829f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0332/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "f06de4256eb633e08a3f3df807b573c8f785d58b972c2d09306f56883d700b3e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0333/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "ce987225940e8f9637be00c6fbb55189652715fc454331234122dae639bd0433",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0334/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "4cde22471c7846d8f60a94c44e69b4567c32eb2d4f798f830469c2ff173cf727",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0335/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "958633c2d85fcccb8a424471b05f21f8fc731afa3e08f7a426a83d74ed85e16c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0336/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "5a005a4226e9a7a4a3df0e6a35cc6cd612bb51356b8462b1acc5fb536defcf9f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0337/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "31a5f15ff01418e40c5408812ef99e089f9bb78e077852d87681e9ed3606597f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0338/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "33283068a58106ce2b4676fdeff7b24e1549f4e1816cbebc767020cc3636fac8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0339/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "00865f3428e96b1226c00f576c5bce2fb6690e8ebd3a70e1777c5eb2257a485d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0340/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "db5a595ddeeec93197f70e3a72c91b1c7f134f4fd18278404518738bf6fbab0c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0341/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "5ab763f02bb995e4906c50a6add37dc5ce077d6fffb2eada2d472457acd4a9bf",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0342/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "9fab8bafe01bce746519c09ed4c0a5cd006b1098b78c2bef11b2cd1ce1ab0524",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0343/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "f9d6b0d26b8219c64e07b1ed7409602e8ac4f52d971282553064ca0de85bb827",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0344/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "fd6ccaa08833dfd8b2eeba583b34fcb34d5bb51ba98f359a41eae74fb6f840ae",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0345/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "df2ca5ec986a7403dfbfc347d1579bdff35e8698b8f5dd40a1959dc221d935fb",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0346/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "cc7b7a1da3150d02c587e97de5c7f6b171f6b490fefd62344bf18e4b3c63d89c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0347/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "ab6c5709f5124d82a3c30d84786b54473623551872e5ac671f1c6d4856dd904f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0348/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "d37abd7c536ee02a0d82e2e6d6dc173c14b5f3f180bf2d950f68dd0fe91fcd40",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0349/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "c0d9d3e42c1fdc53e25fa03166b512deec4b2c9791dfff6a58e15930b04ffe11",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0350/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "8b020737011cc57442d776b67543aa3e84eafa4a34bda8013ee11f12443c0f0b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0351/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "e8f72cf902fb85244e0cdc549bacadae5aa5edbe3211db95c16b22013b5a7130",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0352/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "973a2d5678b41eb7c71c5559124767ae3366ad75b33f9cfef41a5e03b3df98d2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0353/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "eef39c259fad84837df5da9034f222686b202a2f83387b9b098657318590094d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0354/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "af40b94f6a7fadb867a49ae4148fb0aafd36e148137ac655b87a3e9ccd5f8357",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0355/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "3e81fff3d9621a2b1e5b0fb0c6f9d0b3dedd23b67a4552cd4de5f9af7cd811b3",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0356/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "9725a0a5a777166934ab9ea360ec2db82d1798570b022d50ac15ad13577f8635",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0357/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "d2cd627c85d6f1b04a688f88fcd130c690940272288badde1dbddf03fc6ed9fd",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0358/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "b851d80595d963e4e7dec50da47fa21346cfce7c48956745e7f5af74378972cd",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0359/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "4f1c92ae12183c1b83454e9da45b7c919eb4497e3216a5b3ddf73b228df1a604",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0360/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "327e752475597cf3da908f51fdd57dcf82cbf2fedccab8f5d4cfe546e3ce413a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0361/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "ec6e73d5c3bbdea7ceebbeca0b4cdaee1104eba5686a17cd21f1e89b5c55c83c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0362/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "5215de30079d1109c2e7a8b8b08492fca1bea272909c9127cca1ff385f7c1f44",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0363/twitch/seed-400.pt": {
+      "bytes": 186968,
+      "sha256": "d28b26653571d4336185e6b0aa1e1a7bd32dec0ce16dfbd4f776895ec2f985cd",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0364/twitch/seed-401.pt": {
+      "bytes": 186968,
+      "sha256": "9b87be108d27629f568cb11970599f75db92fe974688f0e491dc62b0425136b2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0365/twitch/seed-402.pt": {
+      "bytes": 186968,
+      "sha256": "47225c24b4047ed1dfac10b04cb7aca1dc2e2d03630b86f71900153bddf4b4b1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0369/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "0816cdb9f9a8303de14ce9cd541ab7f657a7c83807d54ef5998d3899997594ea",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0370/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "65ec14e677d66745560122bf1aa92fa4242e00f62b57bbc0d9188bb0ad71fb9b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0371/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "06807490e29d684b08c233e344906a95016b8110ba9a13efca02356e535c5fe1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0372/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "718a96ccc552bfc3bebf0e68944e7aa1fd23f5f8dda01d99abb3f208018aa81e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0373/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "5fbd2a452409abc34236d2c5cb5bce9fe3b92ce9a60971bd2eda439e221463a5",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0374/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "746b21c2e667b7118fde470f7928cf98a19bac595b41ce1c9f7094360a25d3e8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0375/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "b069396e93dedcb29c0b67ca54ae42159a083bd8cedf77c10058f7dfeb61d9a1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0376/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "196af123459ea5b5f574ee6fa3b9451f4387299190b9edae4ecff535a7d292f8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0377/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "e503c1a8d4689fef57b54b690c298bc562bcb0eb80bbc3bbbd00328c67cc2671",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0378/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "fa5d6910572d53478b920d8e0fb37701d8e9bd8eb702e24392ec14552da02c82",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0379/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "13f09c0fda28f83053990bfe9a79bf396d3fc1b09a4f888a5b55b2a1db9a4328",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0380/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "51072ab4fbba826114a2d56a6e348e29cd1bac80597bfc858fe984de8b82ea4f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0381/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "778948f0ef177c69fee4f775aff55eb6c26dfaa57d9597ceb889ce08014bc1c0",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0382/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "1fa36add67b97ad7e6d7d1a4e1ec81c71a00a3f91af4379e5eeb04ade55fa107",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0383/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "1798b348fc2cdeeb100caefbca96c21c60f09837a1a8d35ab64242c7af7a8d06",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0384/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "de4c3828871ddf995b80b42315796114b138643853ea5b7b25fa8ddd2a38332d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0385/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "948c4c18ce54a333787fbdec677989fef3ce57f540a2ed44b0cfb5d4ad72f121",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0386/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "751c1b2bb2380451dba6688e27c6133528e0214773d70face260f103ef2bd5b4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0387/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "1b4ba181cb167070a2ce15469dd306e459198ad826d41270bcf553cca452d0c2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0388/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "670c006127f83c7126100e046d75f7224fa7d54b8c295c5e6039d07416b1e7b9",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0389/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "4eaeb9759c0a490fff166d1ecc48b5552e5acdc8f8b5c66735f44fed0e065e11",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0390/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "8bc2d590d8b219b5fb65eac9251ecd01a01a2473204260b295bf608c6e6c01a1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0391/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "35aff9acac004c9c4a896dd3d40a6446fad1935a16ba502b43c177b3f9fcbcbf",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0392/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "181cf7905192539939eb9cacf91a83c303a05237901f99e9c64f71b3b9ffa8ce",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0393/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "fc702f8c157885912a878c2e0c6f9e1185417eeacaa7d8449e11fb356e50bd0c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0394/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "7f013c7f437f31c6892833bbccc5df7370083ac48c85faccdd5b5c6137473ac7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0395/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "527c99bb14191b1fb2b2dec9c711035330925840752e89d3cdecb74a8fa1c38a",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0396/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "b6628418cbea03206d739e84c963ff6011ef7d983a8be9d721d31bdfff2b3924",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0397/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "f109dde412f9bd6080ecf13dfb7f3209b92ad6e0352a320238bc1a79367d1b60",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0398/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "47886c2abbe3b72c77a4818340bc9a59bbd8efadc38af1b4c8816e49bb63890c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0399/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "f8823160d4d8eb8c310dc71aaaf10dc648674096a2b6b100bf1e5a75cb522123",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0400/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "6c36707d68bffa8f600df90c8792f1e3e7692a11edfaec374727498171270f70",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0401/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "2029f7e67d9a8e2bb5efcd9a5f854d86507a50d5c7a5ccd660b4bc53bd5a25cb",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0402/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "f4f8d17d91739b36e1c3c3d234900c5cbf1841c51128ac3587f3742a8ed8cf10",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0403/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "358dff9ccaf493a0032dde9a1542bf8b23cc64e803f13cf0a645f528076f68d5",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0404/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "01bc7a3f82141f1d14bd18189a12790185b3974e2f2b2ffb7792cc633ccd3c8c",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0405/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "0f7e008f740b561db458f3a1a3be11580b1f734e7ed4cf8f39e631992bd115c5",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0406/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "c1a2eaa3d8bd5a390acb484d90693f4071985e9645137320bc4a1e91cab20817",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0407/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "7906893f9d56b10bd50cd16ff941f6278de56b5b9ba6c96634939a669bc4be06",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0408/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "9bce095e210572114352f244e12a5ddf8375a73be8b6a54be3366a6e8cf3c813",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0409/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "c3a23912124149afa7b991ea69747918021b3814625e5b3f8dc569d34eb5c0ef",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0410/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "726519be0fb8d4ab430fcbb5c6a65060d79f3d00e0782704a8273703c3556b50",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0411/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "ae2e9e2ddbc38915ab8f5b169b857c0b2fc541c6151c5d5f40faa415da36518e",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0412/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "e714d69d60b1842083776debce322e86e9f0e2c5e1ef3f42821409fe26dc2ae1",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0413/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "68f38ce19ac8439dc9d83ecc23e921f3faaa2b96cc2b438fc445b166089193ef",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0414/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "10b8fc78a881e886df887e63d20c82665c7299e99fae0738c7c03142d4babd10",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0415/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "4f09c0d7195a617ffd7a5dc5d84ed2faff3882febbcfa37c1f7d33f487fbc23b",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0416/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "7b023486097098cc3ddd7891554ab81e0a074d663f4488c547e8c919c017d9ef",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0417/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "764623f4c4ebf50d5d9a19509c42e1e2b68a23974026fbdd448ab6f104621a7f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0418/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "926bec4ba6e26dd016d5b971ed669b24b93ef3a969984641ba9c02feaed95035",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0419/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "8e3078b1f70e4b6082b7b18ea021f3858b35e1deb2ae5a452f4dc2acabf69bf2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0420/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "871ebee5daa3474bec890803dcb01d47f3dcea0cc98b5aa524d8e06e9c367f0f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0421/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "495655bea31c3b93b0c472e994fd1ac8041f23a6804e537cba25ea19de250ed2",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0422/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "bc1d8c10e5da42cf8d3421f1d41931c1d965c12a7cccc63a677c81a7639a5ed5",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0423/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "537e620e9dd38d7e73b366ff6e8826c1105b3880b52f16f199d72a6950acb3ec",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0424/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "917279e1b397e4e45d8bc6164b93849ec60f78045ddd159758f68d9b2d3da2ea",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0425/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "667b0f440e9444af7735d0189936d95a3c4cf8d1e4eb3fde31758a830caea384",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0426/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "f181475ccae00c42362fee25dacb238c697fc1928f456df3a2f1c94bd4bcb420",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0427/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "daebad851bf0d2aecff556024ea261001db80c25c991258d3d9af33466fdd90f",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0428/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "985783a0ff48fe776e0e521d9102c9dd852bdd94d942d8cb00b0321e01fa7aa4",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0429/coauthor_dblp/seed-400.pt": {
+      "bytes": 1117272,
+      "sha256": "e197bf48b168383a4b6524eaa2841d4343f2e06ec4fbffba554c8102edb15864",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0430/coauthor_dblp/seed-401.pt": {
+      "bytes": 1117272,
+      "sha256": "e61f57507196f98976b45272f0a97f933f8a3e12c78b3f6a8e91be77e9ea0ff7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0431/coauthor_dblp/seed-402.pt": {
+      "bytes": 1117272,
+      "sha256": "53d06b20cd0e7bde061b05170fae9ff8517be72d2051550202bf78fc0a11fe7d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0432/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "6c4df73bdb0a922602696f1af16b8ea1d00f62b8ba52969bca59bdf489459ef7",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0433/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "fea8ecf762cb840cea763da3eb8451bcff9c06c4cad7d0832d347d515f8a5798",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0434/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "ce4ca63ec03809307da931bcc01bfb35bd417690f0cc2c15cea0fd2690cb83b8",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0435/cora/seed-400.pt": {
+      "bytes": 86040,
+      "sha256": "b9c21ade5fe1fd838f22ec9f0d8ed3f64974487476982f98c7bf271d72365761",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0436/cora/seed-401.pt": {
+      "bytes": 86040,
+      "sha256": "509366d2ce50633dd416a991bb7838c528becc149a409eeee34a8d95f7bc519d",
+      "role": "seed_logits_and_masks_for_result"
+    },
+    "experiment_artifacts/unified_aux_ablations_20261017/logits/job-0437/cora/seed-402.pt": {
+      "bytes": 86040,
+      "sha256": "91afcfc8f664cd708cab406594d9c7a205b5a241da09f9eb6b7ed88841aa07d9",
+      "role": "seed_logits_and_masks_for_result"
+    }
+  }
+}

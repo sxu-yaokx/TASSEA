@@ -1,0 +1,3 @@
+# Optional local Qwen embedding route; model weights are downloaded separately.
+-r requirements-api.txt
+sentence-transformers==3.4.1

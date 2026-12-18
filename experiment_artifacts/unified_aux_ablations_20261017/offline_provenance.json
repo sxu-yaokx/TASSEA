@@ -1,0 +1,18 @@
+{
+  "source": "experiment_artifacts\\unified_aux_all_backbones_20261016\\main_experiment_summary.json",
+  "sha256": "8ec10f6bae86c20e286e8a94244e3c8922dd8d3c8f10f4d88102bbdc4e8f82b1",
+  "pairs": 207,
+  "beta_candidates": [
+    0.0,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "selection": "mean validation Accuracy across seed400-402; test scored only after selection",
+  "new_training": false,
+  "new_api": false
+}

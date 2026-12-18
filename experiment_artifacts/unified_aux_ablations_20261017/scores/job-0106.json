@@ -1,0 +1,47 @@
+{
+  "job": {
+    "id": "job-0106",
+    "dataset": "coauthor_dblp",
+    "method": "UniGCNII",
+    "variant": "raw",
+    "family": "anchor",
+    "arm": "raw",
+    "seed": 401,
+    "alpha": 0.25,
+    "gamma": 1.0,
+    "dim": 512,
+    "control": "none",
+    "reuse": true
+  },
+  "source_logits": "experiment_artifacts\\unified_aux_all_backbones_20261016\\logits\\UniGCNII\\coauthor_dblp\\raw\\coauthor_dblp\\seed-401.pt",
+  "logits_sha256": "24fc3f6912acb251509a1bd1fe5a4797f716a0baa130df22dd1d35b16bb91541",
+  "split_sha256": "bed20f4b2ea8280684ca9c306357bd8f1d11e484fcf8c2c0be9fc2a7f4ec7c56",
+  "probability": {
+    "kind": "train_only_extratrees",
+    "path": "experiment_artifacts\\unified_aux_v1_alpha0p25_tree_llm_20261016\\probabilities\\tree\\coauthor_dblp\\seed-401.pt",
+    "sha256": "9b37d6acdf2f699c6cedffc314a2b3d0492ebdd3c57c3b2925e1770fd992314f"
+  },
+  "beta": 1.0,
+  "metrics": {
+    "valid": {
+      "base": {
+        "acc": 89.97578692493947,
+        "macro_f1": 89.54242017817803
+      },
+      "plus_probability": {
+        "acc": 89.43341404358354,
+        "macro_f1": 88.93334313983897
+      }
+    },
+    "test": {
+      "base": {
+        "acc": 89.77338756536896,
+        "macro_f1": 89.08192063412318
+      },
+      "plus_probability": {
+        "acc": 89.10517141196979,
+        "macro_f1": 88.27904176927558
+      }
+    }
+  }
+}

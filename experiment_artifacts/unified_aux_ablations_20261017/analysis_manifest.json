@@ -1,0 +1,16 @@
+{
+  "training_counts": {
+    "complete": 435,
+    "infeasible": 3
+  },
+  "total_jobs": 438,
+  "complete_groups": 145,
+  "complete_three_seed_groups": 145,
+  "pending_probability_models": [],
+  "asset_status": "complete_with_infeasible",
+  "profiling_complete": true,
+  "profiling_completed": 24,
+  "report": "research\\unified_aux_20261017\\ablation_results.md",
+  "report_sha256": "77fd94b41de0dbae7b3393ab4bc9abf2cd934be01603193d1adcc874065b490f",
+  "selection_uses_test": false
+}

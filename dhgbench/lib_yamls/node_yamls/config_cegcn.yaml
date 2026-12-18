@@ -1,0 +1,8 @@
+default:
+  All_num_layers: 2
+  MLP_hidden: 128
+  epochs: 100
+  dropout: 0.5
+  lr: 1.0e-3
+  wd: 0.0
+  use_bn: true

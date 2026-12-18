@@ -1,0 +1,28 @@
+# Credentials and local configuration
+.env
+.env.*
+*.key
+secrets.json
+secrets.yaml
+
+# External datasets, model caches, API responses, and training outputs
+data/snapshots/*
+!data/snapshots/README.md
+data/external/*
+llmHG/data/*
+experiment_artifacts/unified_aux_ablations_20261017/api_cache/
+experiment_artifacts/unified_aux_ablations_20261017/assets/
+experiment_artifacts/unified_aux_ablations_20261017/probabilities/
+experiment_artifacts/unified_aux_ablations_20261017/prompts/
+experiment_artifacts/unified_aux_ablations_20261017/runs/
+experiment_artifacts/unified_aux_ablations_20261017/logits/
+experiment_artifacts/unified_aux_ablations_20261017/logs/
+experiment_artifacts/unified_aux_all_backbones_20261016/logits/
+experiment_artifacts/unified_aux_v1_20261016/snapshots/
+*.pt
+*.pth
+*.ckpt
+*.log
+__pycache__/
+.pytest_cache/
+.venv/

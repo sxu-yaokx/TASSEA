@@ -1,0 +1,49 @@
+{
+  "job": {
+    "id": "job-0177",
+    "dataset": "coauthor_dblp",
+    "method": "AllSetformer",
+    "variant": "align",
+    "family": "modules",
+    "arm": "align",
+    "seed": 400,
+    "alpha": 0.25,
+    "gamma": 1.0,
+    "dim": 512,
+    "control": "none"
+  },
+  "source_logits": "experiment_artifacts\\unified_aux_ablations_20261017\\logits\\job-0177\\coauthor_dblp\\seed-400.pt",
+  "logits_sha256": "b36246f36cc897c19c5e887f60c292bb7a84e30bf12f0d9c4b8c8bf24d58d705",
+  "split_sha256": "a5320ba346722aaac5266e492500557b3b7d4d9dab91dc3839f9a59b5aa5c5d7",
+  "probability": {
+    "kind": "train_only_extratrees",
+    "path": "experiment_artifacts\\unified_aux_v1_alpha0p25_tree_llm_20261016\\probabilities\\tree\\coauthor_dblp\\seed-400.pt",
+    "sha256": "b8222a2df8518b163606f2626afae62ff9e237f45419151b7505f07cacd34fa0"
+  },
+  "beta": 1.0,
+  "metrics": {
+    "valid": {
+      "base": {
+        "acc": 89.60774818401937,
+        "macro_f1": 89.14349904081004
+      },
+      "plus_probability": {
+        "acc": 89.71428571428571,
+        "macro_f1": 89.25277971486554
+      }
+    },
+    "test": {
+      "base": {
+        "acc": 89.73465039705597,
+        "macro_f1": 89.3144061583836
+      },
+      "plus_probability": {
+        "acc": 89.79275614952546,
+        "macro_f1": 89.37739474406702
+      }
+    }
+  },
+  "seconds": 28.53099999999995,
+  "device": "cuda:1",
+  "log": "experiment_artifacts\\unified_aux_ablations_20261017\\logs\\job-0177.log"
+}

@@ -1,0 +1,47 @@
+{
+  "job": {
+    "id": "job-0135",
+    "dataset": "NTU2012",
+    "method": "AllSetformer",
+    "variant": "raw",
+    "family": "anchor",
+    "arm": "raw",
+    "seed": 400,
+    "alpha": 0.25,
+    "gamma": 1.0,
+    "dim": 512,
+    "control": "none",
+    "reuse": true
+  },
+  "source_logits": "experiment_artifacts\\unified_aux_all_backbones_20261016\\logits\\AllSetformer\\NTU2012\\raw\\NTU2012\\seed-400.pt",
+  "logits_sha256": "6510f21f14ed510a5abef076c5f7262a6dec9d9a9d61f7bc1807216f6ef0b59a",
+  "split_sha256": "b4f3e2971de1de9aeb9b7ae1159770c264b0b5a66f222983b9c102bb0854e085",
+  "probability": {
+    "kind": "train_only_extratrees",
+    "path": "experiment_artifacts\\unified_aux_v1_alpha0p25_tree_llm_20261016\\probabilities\\tree\\NTU2012\\seed-400.pt",
+    "sha256": "89800251ce50ad57bfc7a31d84a9b35b1806457212aec5eec30aa1b49f7e88b5"
+  },
+  "beta": 1.0,
+  "metrics": {
+    "valid": {
+      "base": {
+        "acc": 88.27037773359841,
+        "macro_f1": 83.36950906706917
+      },
+      "plus_probability": {
+        "acc": 88.27037773359841,
+        "macro_f1": 82.61528330148714
+      }
+    },
+    "test": {
+      "base": {
+        "acc": 87.07753479125249,
+        "macro_f1": 80.90614772096384
+      },
+      "plus_probability": {
+        "acc": 87.67395626242545,
+        "macro_f1": 81.87146640570612
+      }
+    }
+  }
+}
